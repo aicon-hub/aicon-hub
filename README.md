@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 760 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 761 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/jago-grahak-jago-reel-making-challenge-2026-10000-6-december-guide.html">Jago Grahak Jago reel challenge: ten ₹10,000 prizes</a><br>
-<a href="https://aicon-hub.github.io/posts/iisc-shraman-foundation-ug-fellowships-2026-70000-31-december-guide.html">IISc Shraman UG fellowships: up to ₹70,000 a year</a><br>
-<a href="https://aicon-hub.github.io/posts/samarth-bharat-viksit-bharat-painting-contest-2026-15000-prizes-guide.html">Samarth Bharat painting contest: ₹15,000 prizes</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/monash-malaysia-gems-2027-phd-scholarship-tuition-stipend-guide.html">Monash GEMS: PhD tuition waiver, stipend and study abroad</a><br>
+<a href="https://aicon-hub.github.io/posts/jago-grahak-jago-reel-making-challenge-2026-10000-6-december-guide.html">Jago Grahak Jago reel challenge: ten ₹10,000 prizes</a><br>
+<a href="https://aicon-hub.github.io/posts/iisc-shraman-foundation-ug-fellowships-2026-70000-31-december-guide.html">IISc Shraman UG fellowships: up to ₹70,000 a year</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>

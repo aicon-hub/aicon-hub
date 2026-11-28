@@ -1,11 +1,15 @@
 {
-  "checked_at_utc": "2026-11-27 22:07 UTC",
-  "checked_at_ist": "28 Nov 2026, 03:37 AM IST",
-  "archive_entries": 760,
+  "checked_at_utc": "2026-11-28 13:16 UTC",
+  "checked_at_ist": "28 Nov 2026, 06:46 PM IST",
+  "archive_entries": 761,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
+    {
+      "title": "Monash GEMS: PhD tuition waiver, stipend and study abroad",
+      "url": "https://aicon-hub.github.io/posts/monash-malaysia-gems-2027-phd-scholarship-tuition-stipend-guide.html"
+    },
     {
       "title": "Jago Grahak Jago reel challenge: ten ₹10,000 prizes",
       "url": "https://aicon-hub.github.io/posts/jago-grahak-jago-reel-making-challenge-2026-10000-6-december-guide.html"
@@ -13,18 +17,10 @@
     {
       "title": "IISc Shraman UG fellowships: up to ₹70,000 a year",
       "url": "https://aicon-hub.github.io/posts/iisc-shraman-foundation-ug-fellowships-2026-70000-31-december-guide.html"
-    },
-    {
-      "title": "Samarth Bharat painting contest: ₹15,000 prizes",
-      "url": "https://aicon-hub.github.io/posts/samarth-bharat-viksit-bharat-painting-contest-2026-15000-prizes-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-14",
-        "count": 17
-      },
       {
         "date": "2026-11-15",
         "count": 9
@@ -76,52 +72,51 @@
       {
         "date": "2026-11-27",
         "count": 6
+      },
+      {
+        "date": "2026-11-28",
+        "count": 6
       }
     ],
     "commits": [
       {
-        "sha": "a03c6edec6afe5c1a90445f9db316c8cd759c569",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a03c6edec6afe5c1a90445f9db316c8cd759c569",
-        "date_utc": "27 Nov 2026, 12:25 UTC",
-        "day": "2026-11-27",
+        "sha": "a12b30986f14809c685946856d59b623576df19e",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a12b30986f14809c685946856d59b623576df19e",
+        "date_utc": "28 Nov 2026, 11:59 UTC",
+        "day": "2026-11-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "27ab88c407f4223677373b771ec0e17b40ed5f02",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/27ab88c407f4223677373b771ec0e17b40ed5f02",
-        "date_utc": "27 Nov 2026, 12:25 UTC",
-        "day": "2026-11-27",
+        "sha": "c405b4e6648e5f92a07d2982f77be64c27a14b46",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c405b4e6648e5f92a07d2982f77be64c27a14b46",
+        "date_utc": "28 Nov 2026, 11:59 UTC",
+        "day": "2026-11-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "72a4366efb252cfd3b1b10300ae86ce33f75494a",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/72a4366efb252cfd3b1b10300ae86ce33f75494a",
-        "date_utc": "27 Nov 2026, 12:25 UTC",
-        "day": "2026-11-27",
+        "sha": "8ec4053f4cdb939b4831ce8c7ed2484fce82e2cb",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8ec4053f4cdb939b4831ce8c7ed2484fce82e2cb",
+        "date_utc": "28 Nov 2026, 11:59 UTC",
+        "day": "2026-11-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "d4888c2d29bfa36fd6490fd026c6e1b1d754b6de",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/d4888c2d29bfa36fd6490fd026c6e1b1d754b6de",
-        "date_utc": "27 Nov 2026, 12:15 UTC",
-        "day": "2026-11-27",
-        "title": "Make Funded Abroad easier to discover across the site"
+        "sha": "7ffef1972c938a74086bd8cbc5126d5bee5576a7",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7ffef1972c938a74086bd8cbc5126d5bee5576a7",
+        "date_utc": "28 Nov 2026, 11:53 UTC",
+        "day": "2026-11-28",
+        "title": "Publish Monash GEMS 2027 PhD scholarship guide"
       },
       {
-        "sha": "ea7512a3720589b16c96d0b75dbb9eabb748eb10",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ea7512a3720589b16c96d0b75dbb9eabb748eb10",
-        "date_utc": "27 Nov 2026, 05:30 UTC",
-        "day": "2026-11-27",
-        "title": "Refresh Stipendium Hungaricum upcoming-call notice"
+        "sha": "6aae8819c8789340ae4bcdde7edcaf1cc0e7e434",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/6aae8819c8789340ae4bcdde7edcaf1cc0e7e434",
+        "date_utc": "28 Nov 2026, 11:26 UTC",
+        "day": "2026-11-28",
+        "title": "Remove expired coaching deadline from preview and source seed"
       }
     ],
-    "commit_total": 280,
+    "commit_total": 269,
     "calendar": [
-      {
-        "date": "2026-08-29",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-08-30",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-11-27",
         "level": 1,
         "count": 51
+      },
+      {
+        "date": "2026-11-28",
+        "level": 2,
+        "count": 124
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
