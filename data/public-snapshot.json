@@ -1,11 +1,15 @@
 {
-  "checked_at_utc": "2026-11-28 13:16 UTC",
-  "checked_at_ist": "28 Nov 2026, 06:46 PM IST",
-  "archive_entries": 761,
+  "checked_at_utc": "2026-11-28 21:04 UTC",
+  "checked_at_ist": "29 Nov 2026, 02:34 AM IST",
+  "archive_entries": 762,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
+    {
+      "title": "EDISS 2027: Erasmus Mundus masters scholarships",
+      "url": "https://aicon-hub.github.io/posts/ediss-2027-erasmus-mundus-masters-scholarships-application-guide.html"
+    },
     {
       "title": "Monash GEMS: PhD tuition waiver, stipend and study abroad",
       "url": "https://aicon-hub.github.io/posts/monash-malaysia-gems-2027-phd-scholarship-tuition-stipend-guide.html"
@@ -13,10 +17,6 @@
     {
       "title": "Jago Grahak Jago reel challenge: ten ₹10,000 prizes",
       "url": "https://aicon-hub.github.io/posts/jago-grahak-jago-reel-making-challenge-2026-10000-6-december-guide.html"
-    },
-    {
-      "title": "IISc Shraman UG fellowships: up to ₹70,000 a year",
-      "url": "https://aicon-hub.github.io/posts/iisc-shraman-foundation-ug-fellowships-2026-70000-31-december-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-11-28",
-        "count": 6
+        "count": 11
       }
     ],
     "commits": [
       {
-        "sha": "a12b30986f14809c685946856d59b623576df19e",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a12b30986f14809c685946856d59b623576df19e",
-        "date_utc": "28 Nov 2026, 11:59 UTC",
+        "sha": "4e6db99880a9f0428691d2eae91e3c47f282a162",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4e6db99880a9f0428691d2eae91e3c47f282a162",
+        "date_utc": "28 Nov 2026, 14:58 UTC",
         "day": "2026-11-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "c405b4e6648e5f92a07d2982f77be64c27a14b46",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c405b4e6648e5f92a07d2982f77be64c27a14b46",
-        "date_utc": "28 Nov 2026, 11:59 UTC",
+        "sha": "42190cc26bff54cc24ca7fda71cda3b75dc39de1",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/42190cc26bff54cc24ca7fda71cda3b75dc39de1",
+        "date_utc": "28 Nov 2026, 14:58 UTC",
         "day": "2026-11-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "8ec4053f4cdb939b4831ce8c7ed2484fce82e2cb",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8ec4053f4cdb939b4831ce8c7ed2484fce82e2cb",
-        "date_utc": "28 Nov 2026, 11:59 UTC",
+        "sha": "2b3c63e8d73499864bf0d85d5fa98edb4280c220",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2b3c63e8d73499864bf0d85d5fa98edb4280c220",
+        "date_utc": "28 Nov 2026, 14:58 UTC",
         "day": "2026-11-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "7ffef1972c938a74086bd8cbc5126d5bee5576a7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7ffef1972c938a74086bd8cbc5126d5bee5576a7",
-        "date_utc": "28 Nov 2026, 11:53 UTC",
+        "sha": "2488722b0c99d202072d0e3145fbb3682b3192fb",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2488722b0c99d202072d0e3145fbb3682b3192fb",
+        "date_utc": "28 Nov 2026, 14:58 UTC",
         "day": "2026-11-28",
-        "title": "Publish Monash GEMS 2027 PhD scholarship guide"
+        "title": "Keep non-government Monash guide English-only"
       },
       {
-        "sha": "6aae8819c8789340ae4bcdde7edcaf1cc0e7e434",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/6aae8819c8789340ae4bcdde7edcaf1cc0e7e434",
-        "date_utc": "28 Nov 2026, 11:26 UTC",
+        "sha": "78c6e27603d3b03ba49f9423fcb96861a736d4fe",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/78c6e27603d3b03ba49f9423fcb96861a736d4fe",
+        "date_utc": "28 Nov 2026, 14:51 UTC",
         "day": "2026-11-28",
-        "title": "Remove expired coaching deadline from preview and source seed"
+        "title": "Publish EDISS 2027 masters scholarship guide with INR context"
       }
     ],
-    "commit_total": 269,
+    "commit_total": 274,
     "calendar": [
       {
         "date": "2026-08-30",
@@ -570,7 +570,7 @@
       {
         "date": "2026-11-28",
         "level": 2,
-        "count": 124
+        "count": 128
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
