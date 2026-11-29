@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-11-29 10:39 UTC",
-  "checked_at_ist": "29 Nov 2026, 04:09 PM IST",
-  "archive_entries": 763,
+  "checked_at_utc": "2026-11-29 19:25 UTC",
+  "checked_at_ist": "30 Nov 2026, 12:55 AM IST",
+  "archive_entries": 765,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
+      "title": "Energy masters 2027: InnoEnergy fee waivers",
+      "url": "https://aicon-hub.github.io/posts/innoenergy-masters-2027-energy-scholarships-fee-waiver-application-guide.html"
+    },
+    {
+      "title": "KU Leuven 2027: Inspiring the Outstanding Scholarship",
+      "url": "https://aicon-hub.github.io/posts/ku-leuven-inspiring-outstanding-scholarship-2027-28-application-guide.html"
+    },
+    {
       "title": "Queen Elizabeth Commonwealth Scholarships 2027",
       "url": "https://aicon-hub.github.io/posts/queen-elizabeth-commonwealth-scholarships-2027-28-application-guide.html"
-    },
-    {
-      "title": "EDISS 2027: Erasmus Mundus masters scholarships",
-      "url": "https://aicon-hub.github.io/posts/ediss-2027-erasmus-mundus-masters-scholarships-application-guide.html"
-    },
-    {
-      "title": "Monash GEMS: PhD tuition waiver, stipend and study abroad",
-      "url": "https://aicon-hub.github.io/posts/monash-malaysia-gems-2027-phd-scholarship-tuition-stipend-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-11-29",
-        "count": 6
+        "count": 13
       }
     ],
     "commits": [
       {
-        "sha": "58dcc71145c6d3dc2998e59e3252b82bc5fcb866",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/58dcc71145c6d3dc2998e59e3252b82bc5fcb866",
-        "date_utc": "29 Nov 2026, 04:17 UTC",
+        "sha": "eb8ef4aecfed3d4f9a7b1b56ed30f682f6e79928",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/eb8ef4aecfed3d4f9a7b1b56ed30f682f6e79928",
+        "date_utc": "29 Nov 2026, 11:03 UTC",
         "day": "2026-11-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "252b070f6951f336b87160db24091e2480e3d602",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/252b070f6951f336b87160db24091e2480e3d602",
-        "date_utc": "29 Nov 2026, 04:17 UTC",
+        "sha": "f91dd67b12789e972d2efc08cb6b03841eb6aa76",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f91dd67b12789e972d2efc08cb6b03841eb6aa76",
+        "date_utc": "29 Nov 2026, 11:03 UTC",
         "day": "2026-11-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "1e517d46c38104f0661ae812a7136ff2ec478cf7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1e517d46c38104f0661ae812a7136ff2ec478cf7",
-        "date_utc": "29 Nov 2026, 04:17 UTC",
+        "sha": "db73120e48245d81eda08e2ef5a747bdeaaffa41",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/db73120e48245d81eda08e2ef5a747bdeaaffa41",
+        "date_utc": "29 Nov 2026, 11:03 UTC",
         "day": "2026-11-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "3b7a1bdef7836bab74417c6f9c109cf256259e67",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3b7a1bdef7836bab74417c6f9c109cf256259e67",
-        "date_utc": "29 Nov 2026, 04:10 UTC",
+        "sha": "bad2b6f806265d0a7008ff54645142c4f04d0dde",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bad2b6f806265d0a7008ff54645142c4f04d0dde",
+        "date_utc": "29 Nov 2026, 11:02 UTC",
         "day": "2026-11-29",
-        "title": "Publish QECS 2027-28 masters scholarship application guide"
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "be94b1f7824bf9a01ca863c5e5e953bc023015e1",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/be94b1f7824bf9a01ca863c5e5e953bc023015e1",
-        "date_utc": "29 Nov 2026, 02:20 UTC",
+        "sha": "c7c083a1f886b9a52d7106602771e81f586e2398",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c7c083a1f886b9a52d7106602771e81f586e2398",
+        "date_utc": "29 Nov 2026, 11:02 UTC",
         "day": "2026-11-29",
-        "title": "Preserve dated sitemap lastmods instead of daily blanket refresh"
+        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 271,
+    "commit_total": 278,
     "calendar": [
       {
         "date": "2026-08-31",
