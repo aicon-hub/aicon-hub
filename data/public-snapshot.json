@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-11-28 21:04 UTC",
-  "checked_at_ist": "29 Nov 2026, 02:34 AM IST",
+  "checked_at_utc": "2026-11-29 02:18 UTC",
+  "checked_at_ist": "29 Nov 2026, 07:48 AM IST",
   "archive_entries": 762,
   "homepage_status": 200,
   "stars": 2,
@@ -21,10 +21,6 @@
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-15",
-        "count": 9
-      },
       {
         "date": "2026-11-16",
         "count": 7
@@ -76,9 +72,20 @@
       {
         "date": "2026-11-28",
         "count": 11
+      },
+      {
+        "date": "2026-11-29",
+        "count": 1
       }
     ],
     "commits": [
+      {
+        "sha": "b465b5a5d5e6c104df1ff4c2cc506817ef7376a3",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b465b5a5d5e6c104df1ff4c2cc506817ef7376a3",
+        "date_utc": "29 Nov 2026, 02:12 UTC",
+        "day": "2026-11-29",
+        "title": "Refresh calibre and Clonezilla release versions from official sources"
+      },
       {
         "sha": "4e6db99880a9f0428691d2eae91e3c47f282a162",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4e6db99880a9f0428691d2eae91e3c47f282a162",
@@ -106,22 +113,10 @@
         "date_utc": "28 Nov 2026, 14:58 UTC",
         "day": "2026-11-28",
         "title": "Keep non-government Monash guide English-only"
-      },
-      {
-        "sha": "78c6e27603d3b03ba49f9423fcb96861a736d4fe",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/78c6e27603d3b03ba49f9423fcb96861a736d4fe",
-        "date_utc": "28 Nov 2026, 14:51 UTC",
-        "day": "2026-11-28",
-        "title": "Publish EDISS 2027 masters scholarship guide with INR context"
       }
     ],
-    "commit_total": 274,
+    "commit_total": 266,
     "calendar": [
-      {
-        "date": "2026-08-30",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-08-31",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-11-28",
         "level": 2,
         "count": 128
+      },
+      {
+        "date": "2026-11-29",
+        "level": 0,
+        "count": 0
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
