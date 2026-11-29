@@ -1,11 +1,15 @@
 {
-  "checked_at_utc": "2026-11-29 02:18 UTC",
-  "checked_at_ist": "29 Nov 2026, 07:48 AM IST",
-  "archive_entries": 762,
+  "checked_at_utc": "2026-11-29 10:39 UTC",
+  "checked_at_ist": "29 Nov 2026, 04:09 PM IST",
+  "archive_entries": 763,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
+    {
+      "title": "Queen Elizabeth Commonwealth Scholarships 2027",
+      "url": "https://aicon-hub.github.io/posts/queen-elizabeth-commonwealth-scholarships-2027-28-application-guide.html"
+    },
     {
       "title": "EDISS 2027: Erasmus Mundus masters scholarships",
       "url": "https://aicon-hub.github.io/posts/ediss-2027-erasmus-mundus-masters-scholarships-application-guide.html"
@@ -13,10 +17,6 @@
     {
       "title": "Monash GEMS: PhD tuition waiver, stipend and study abroad",
       "url": "https://aicon-hub.github.io/posts/monash-malaysia-gems-2027-phd-scholarship-tuition-stipend-guide.html"
-    },
-    {
-      "title": "Jago Grahak Jago reel challenge: ten ₹10,000 prizes",
-      "url": "https://aicon-hub.github.io/posts/jago-grahak-jago-reel-making-challenge-2026-10000-6-december-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-11-29",
-        "count": 1
+        "count": 6
       }
     ],
     "commits": [
       {
-        "sha": "b465b5a5d5e6c104df1ff4c2cc506817ef7376a3",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b465b5a5d5e6c104df1ff4c2cc506817ef7376a3",
-        "date_utc": "29 Nov 2026, 02:12 UTC",
+        "sha": "58dcc71145c6d3dc2998e59e3252b82bc5fcb866",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/58dcc71145c6d3dc2998e59e3252b82bc5fcb866",
+        "date_utc": "29 Nov 2026, 04:17 UTC",
         "day": "2026-11-29",
-        "title": "Refresh calibre and Clonezilla release versions from official sources"
-      },
-      {
-        "sha": "4e6db99880a9f0428691d2eae91e3c47f282a162",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4e6db99880a9f0428691d2eae91e3c47f282a162",
-        "date_utc": "28 Nov 2026, 14:58 UTC",
-        "day": "2026-11-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "42190cc26bff54cc24ca7fda71cda3b75dc39de1",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/42190cc26bff54cc24ca7fda71cda3b75dc39de1",
-        "date_utc": "28 Nov 2026, 14:58 UTC",
-        "day": "2026-11-28",
+        "sha": "252b070f6951f336b87160db24091e2480e3d602",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/252b070f6951f336b87160db24091e2480e3d602",
+        "date_utc": "29 Nov 2026, 04:17 UTC",
+        "day": "2026-11-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "2b3c63e8d73499864bf0d85d5fa98edb4280c220",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2b3c63e8d73499864bf0d85d5fa98edb4280c220",
-        "date_utc": "28 Nov 2026, 14:58 UTC",
-        "day": "2026-11-28",
+        "sha": "1e517d46c38104f0661ae812a7136ff2ec478cf7",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1e517d46c38104f0661ae812a7136ff2ec478cf7",
+        "date_utc": "29 Nov 2026, 04:17 UTC",
+        "day": "2026-11-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "2488722b0c99d202072d0e3145fbb3682b3192fb",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2488722b0c99d202072d0e3145fbb3682b3192fb",
-        "date_utc": "28 Nov 2026, 14:58 UTC",
-        "day": "2026-11-28",
-        "title": "Keep non-government Monash guide English-only"
+        "sha": "3b7a1bdef7836bab74417c6f9c109cf256259e67",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3b7a1bdef7836bab74417c6f9c109cf256259e67",
+        "date_utc": "29 Nov 2026, 04:10 UTC",
+        "day": "2026-11-29",
+        "title": "Publish QECS 2027-28 masters scholarship application guide"
+      },
+      {
+        "sha": "be94b1f7824bf9a01ca863c5e5e953bc023015e1",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/be94b1f7824bf9a01ca863c5e5e953bc023015e1",
+        "date_utc": "29 Nov 2026, 02:20 UTC",
+        "day": "2026-11-29",
+        "title": "Preserve dated sitemap lastmods instead of daily blanket refresh"
       }
     ],
-    "commit_total": 266,
+    "commit_total": 271,
     "calendar": [
       {
         "date": "2026-08-31",
@@ -569,8 +569,8 @@
       },
       {
         "date": "2026-11-29",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
