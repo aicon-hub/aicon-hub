@@ -1,11 +1,15 @@
 {
-  "checked_at_utc": "2026-11-29 19:25 UTC",
-  "checked_at_ist": "30 Nov 2026, 12:55 AM IST",
+  "checked_at_utc": "2026-11-30 02:01 UTC",
+  "checked_at_ist": "30 Nov 2026, 07:31 AM IST",
   "archive_entries": 765,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
+    {
+      "title": "Bioceb2027: bioeconomy masters scholarships",
+      "url": "https://aicon-hub.github.io/posts/bioceb-2027-erasmus-mundus-bioeconomy-scholarship-application-guide.html"
+    },
     {
       "title": "Energy masters 2027: InnoEnergy fee waivers",
       "url": "https://aicon-hub.github.io/posts/innoenergy-masters-2027-energy-scholarships-fee-waiver-application-guide.html"
@@ -13,18 +17,10 @@
     {
       "title": "KU Leuven 2027: Inspiring the Outstanding Scholarship",
       "url": "https://aicon-hub.github.io/posts/ku-leuven-inspiring-outstanding-scholarship-2027-28-application-guide.html"
-    },
-    {
-      "title": "Queen Elizabeth Commonwealth Scholarships 2027",
-      "url": "https://aicon-hub.github.io/posts/queen-elizabeth-commonwealth-scholarships-2027-28-application-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-16",
-        "count": 7
-      },
       {
         "date": "2026-11-17",
         "count": 53
@@ -75,53 +71,52 @@
       },
       {
         "date": "2026-11-29",
-        "count": 13
+        "count": 17
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
       }
     ],
     "commits": [
+      {
+        "sha": "34875c28c5440407e0a0e9743ae39daa7dce08ff",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/34875c28c5440407e0a0e9743ae39daa7dce08ff",
+        "date_utc": "29 Nov 2026, 19:37 UTC",
+        "day": "2026-11-29",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "645c43fe4c17c1878897b3eee143541f1112c932",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/645c43fe4c17c1878897b3eee143541f1112c932",
+        "date_utc": "29 Nov 2026, 19:37 UTC",
+        "day": "2026-11-29",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "07f6dabafccdcc0a75648417ab8ec4fcbf7f8fc8",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/07f6dabafccdcc0a75648417ab8ec4fcbf7f8fc8",
+        "date_utc": "29 Nov 2026, 19:37 UTC",
+        "day": "2026-11-29",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "1ae8063137b4963b95cbdee0098cbfe5e6f72d79",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1ae8063137b4963b95cbdee0098cbfe5e6f72d79",
+        "date_utc": "29 Nov 2026, 19:31 UTC",
+        "day": "2026-11-29",
+        "title": "Publish Bioceb 2027 guide and remove expired ASAP Thavanur course"
+      },
       {
         "sha": "eb8ef4aecfed3d4f9a7b1b56ed30f682f6e79928",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/eb8ef4aecfed3d4f9a7b1b56ed30f682f6e79928",
         "date_utc": "29 Nov 2026, 11:03 UTC",
         "day": "2026-11-29",
         "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "f91dd67b12789e972d2efc08cb6b03841eb6aa76",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f91dd67b12789e972d2efc08cb6b03841eb6aa76",
-        "date_utc": "29 Nov 2026, 11:03 UTC",
-        "day": "2026-11-29",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "db73120e48245d81eda08e2ef5a747bdeaaffa41",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/db73120e48245d81eda08e2ef5a747bdeaaffa41",
-        "date_utc": "29 Nov 2026, 11:03 UTC",
-        "day": "2026-11-29",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "bad2b6f806265d0a7008ff54645142c4f04d0dde",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bad2b6f806265d0a7008ff54645142c4f04d0dde",
-        "date_utc": "29 Nov 2026, 11:02 UTC",
-        "day": "2026-11-29",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "c7c083a1f886b9a52d7106602771e81f586e2398",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c7c083a1f886b9a52d7106602771e81f586e2398",
-        "date_utc": "29 Nov 2026, 11:02 UTC",
-        "day": "2026-11-29",
-        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 278,
+    "commit_total": 275,
     "calendar": [
-      {
-        "date": "2026-08-31",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-01",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-11-29",
         "level": 1,
         "count": 1
+      },
+      {
+        "date": "2026-11-30",
+        "level": 0,
+        "count": 0
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",

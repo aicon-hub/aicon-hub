@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/innoenergy-masters-2027-energy-scholarships-fee-waiver-application-guide.html">Energy masters 2027: InnoEnergy fee waivers</a><br>
-<a href="https://aicon-hub.github.io/posts/ku-leuven-inspiring-outstanding-scholarship-2027-28-application-guide.html">KU Leuven 2027: Inspiring the Outstanding Scholarship</a><br>
-<a href="https://aicon-hub.github.io/posts/queen-elizabeth-commonwealth-scholarships-2027-28-application-guide.html">Queen Elizabeth Commonwealth Scholarships 2027</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/bioceb-2027-erasmus-mundus-bioeconomy-scholarship-application-guide.html">Bioceb2027: bioeconomy masters scholarships</a><br>
+<a href="https://aicon-hub.github.io/posts/innoenergy-masters-2027-energy-scholarships-fee-waiver-application-guide.html">Energy masters 2027: InnoEnergy fee waivers</a><br>
+<a href="https://aicon-hub.github.io/posts/ku-leuven-inspiring-outstanding-scholarship-2027-28-application-guide.html">KU Leuven 2027: Inspiring the Outstanding Scholarship</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
