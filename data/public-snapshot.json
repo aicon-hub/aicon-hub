@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-01 02:38 UTC",
-  "checked_at_ist": "01 Dec 2026, 08:08 AM IST",
-  "archive_entries": 754,
+  "checked_at_utc": "2026-12-01 21:34 UTC",
+  "checked_at_ist": "02 Dec 2026, 03:04 AM IST",
+  "archive_entries": 766,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "Bioceb2027: bioeconomy masters scholarships",
-      "url": "https://aicon-hub.github.io/posts/bioceb-2027-erasmus-mundus-bioeconomy-scholarship-application-guide.html"
+      "title": "Erasmus Mundus masters scholarships 2027: all nine programmes and deadlines",
+      "url": "https://aicon-hub.github.io/posts/erasmus-mundus-masters-scholarships-2027-all-programmes-deadlines-guide.html"
     },
     {
-      "title": "Energy masters 2027: InnoEnergy fee waivers",
-      "url": "https://aicon-hub.github.io/posts/innoenergy-masters-2027-energy-scholarships-fee-waiver-application-guide.html"
+      "title": "UPSC website now translates into Malayalam: how to use it",
+      "url": "https://aicon-hub.github.io/posts/upsc-website-malayalam-translation-exam-calendar-guide.html"
     },
     {
-      "title": "KU Leuven 2027: Inspiring the Outstanding Scholarship",
-      "url": "https://aicon-hub.github.io/posts/ku-leuven-inspiring-outstanding-scholarship-2027-28-application-guide.html"
+      "title": "Mundus Journalism 2027: Erasmus Mundus masters scholarship",
+      "url": "https://aicon-hub.github.io/posts/mundus-journalism-2027-erasmus-mundus-scholarship-application-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-01",
-        "count": 2
+        "count": 45
       }
     ],
     "commits": [
       {
-        "sha": "886010b63fba8d4c7010ec9276e5b20e43e9e1ef",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/886010b63fba8d4c7010ec9276e5b20e43e9e1ef",
-        "date_utc": "01 Dec 2026, 02:10 UTC",
+        "sha": "af3cc787a9201be7dafcdc5c157297ce57ddd021",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/af3cc787a9201be7dafcdc5c157297ce57ddd021",
+        "date_utc": "01 Dec 2026, 16:40 UTC",
         "day": "2026-12-01",
-        "title": "Correct draw.io guide: release 32.7.4, AI attachment and external media disclosures"
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "1d27208c251e997b20e449f3080c69eb516e352d",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1d27208c251e997b20e449f3080c69eb516e352d",
-        "date_utc": "01 Dec 2026, 00:55 UTC",
+        "sha": "ad448ab64413e8380fedba3739ec79f7a8edfeb8",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ad448ab64413e8380fedba3739ec79f7a8edfeb8",
+        "date_utc": "01 Dec 2026, 16:40 UTC",
         "day": "2026-12-01",
-        "title": "Extend NCERT online science diploma enrolment to 15 December 2026"
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "8974c7807a3eabcd97e64d728ed250768d84876f",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8974c7807a3eabcd97e64d728ed250768d84876f",
-        "date_utc": "30 Nov 2026, 19:56 UTC",
-        "day": "2026-11-30",
-        "title": "Remove six expired Kerala guides and extend APJ Abdul Kalam scholarship to 5 December 2026"
+        "sha": "cc7ff5b3d46329f1316fb1714b152e506ef85331",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cc7ff5b3d46329f1316fb1714b152e506ef85331",
+        "date_utc": "01 Dec 2026, 16:40 UTC",
+        "day": "2026-12-01",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "87751313047a01b01575cd524e95590d570f548b",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/87751313047a01b01575cd524e95590d570f548b",
-        "date_utc": "30 Nov 2026, 19:51 UTC",
-        "day": "2026-11-30",
-        "title": "Update nine more NSP-extended scholarship guides to 31 December 2026 (student) and 15/31 January 2027 (verification)"
+        "sha": "95df8c9632af778960fceecc5351f4ba9323719c",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/95df8c9632af778960fceecc5351f4ba9323719c",
+        "date_utc": "01 Dec 2026, 16:34 UTC",
+        "day": "2026-12-01",
+        "title": "Publish Erasmus Mundus 2027 roundup guide"
       },
       {
-        "sha": "ead65f237ea9a6f9209925d909bf42d2092c34f7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ead65f237ea9a6f9209925d909bf42d2092c34f7",
-        "date_utc": "30 Nov 2026, 19:41 UTC",
-        "day": "2026-11-30",
-        "title": "NSP extension updates, IndiaAI and Khet Bachao poster extensions, remove nine expired 30 November guides"
+        "sha": "0c1d4902f645b3bf8a45e4a16bf709d627fb59db",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0c1d4902f645b3bf8a45e4a16bf709d627fb59db",
+        "date_utc": "01 Dec 2026, 15:17 UTC",
+        "day": "2026-12-01",
+        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 229,
+    "commit_total": 272,
     "calendar": [
       {
         "date": "2026-09-02",
@@ -569,8 +569,8 @@
       },
       {
         "date": "2026-12-01",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 4
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",

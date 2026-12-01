@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 754 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 766 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/bioceb-2027-erasmus-mundus-bioeconomy-scholarship-application-guide.html">Bioceb2027: bioeconomy masters scholarships</a><br>
-<a href="https://aicon-hub.github.io/posts/innoenergy-masters-2027-energy-scholarships-fee-waiver-application-guide.html">Energy masters 2027: InnoEnergy fee waivers</a><br>
-<a href="https://aicon-hub.github.io/posts/ku-leuven-inspiring-outstanding-scholarship-2027-28-application-guide.html">KU Leuven 2027: Inspiring the Outstanding Scholarship</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/erasmus-mundus-masters-scholarships-2027-all-programmes-deadlines-guide.html">Erasmus Mundus masters scholarships 2027: all nine programmes and deadlines</a><br>
+<a href="https://aicon-hub.github.io/posts/upsc-website-malayalam-translation-exam-calendar-guide.html">UPSC website now translates into Malayalam: how to use it</a><br>
+<a href="https://aicon-hub.github.io/posts/mundus-journalism-2027-erasmus-mundus-scholarship-application-guide.html">Mundus Journalism 2027: Erasmus Mundus masters scholarship</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
