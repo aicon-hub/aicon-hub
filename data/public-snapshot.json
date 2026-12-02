@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2026-12-01 21:34 UTC",
-  "checked_at_ist": "02 Dec 2026, 03:04 AM IST",
-  "archive_entries": 766,
+  "checked_at_utc": "2026-12-02 17:36 UTC",
+  "checked_at_ist": "02 Dec 2026, 11:06 PM IST",
+  "archive_entries": 769,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "Erasmus Mundus masters scholarships 2027: all nine programmes and deadlines",
-      "url": "https://aicon-hub.github.io/posts/erasmus-mundus-masters-scholarships-2027-all-programmes-deadlines-guide.html"
+      "title": "Vidya Samunnathi Scholarship 2026-27: Kerala, ₹2,500 to ₹25,000, last date extended to 5 December",
+      "url": "https://aicon-hub.github.io/posts/vidya-samunnathi-scholarship-2026-27-kerala-high-school-degree-pg-phd-5-december-guide.html"
     },
     {
-      "title": "UPSC website now translates into Malayalam: how to use it",
-      "url": "https://aicon-hub.github.io/posts/upsc-website-malayalam-translation-exam-calendar-guide.html"
+      "title": "Kerala ration card entitlement: check it on the AePDS portal",
+      "url": "https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html"
     },
     {
-      "title": "Mundus Journalism 2027: Erasmus Mundus masters scholarship",
-      "url": "https://aicon-hub.github.io/posts/mundus-journalism-2027-erasmus-mundus-scholarship-application-guide.html"
+      "title": "Samraksha portal: licence and permit holders must register by 15 December",
+      "url": "https://aicon-hub.github.io/posts/samraksha-portal-registration-licence-permit-holders-15-december-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-18",
-        "count": 41
-      },
       {
         "date": "2026-11-19",
         "count": 19
@@ -76,52 +72,51 @@
       {
         "date": "2026-12-01",
         "count": 45
+      },
+      {
+        "date": "2026-12-02",
+        "count": 29
       }
     ],
     "commits": [
       {
-        "sha": "af3cc787a9201be7dafcdc5c157297ce57ddd021",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/af3cc787a9201be7dafcdc5c157297ce57ddd021",
-        "date_utc": "01 Dec 2026, 16:40 UTC",
-        "day": "2026-12-01",
+        "sha": "b9a871a4deb3cda00efa4f9ac4fd2938e6ab8cc4",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b9a871a4deb3cda00efa4f9ac4fd2938e6ab8cc4",
+        "date_utc": "02 Dec 2026, 07:13 UTC",
+        "day": "2026-12-02",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "ad448ab64413e8380fedba3739ec79f7a8edfeb8",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ad448ab64413e8380fedba3739ec79f7a8edfeb8",
-        "date_utc": "01 Dec 2026, 16:40 UTC",
-        "day": "2026-12-01",
+        "sha": "f92e3b5ffc91c568ad3eb120d7d62443dfa99489",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f92e3b5ffc91c568ad3eb120d7d62443dfa99489",
+        "date_utc": "02 Dec 2026, 07:13 UTC",
+        "day": "2026-12-02",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "cc7ff5b3d46329f1316fb1714b152e506ef85331",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cc7ff5b3d46329f1316fb1714b152e506ef85331",
-        "date_utc": "01 Dec 2026, 16:40 UTC",
-        "day": "2026-12-01",
+        "sha": "f30beb01bac4cc00ad9bf79c7d60e08a2539320a",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f30beb01bac4cc00ad9bf79c7d60e08a2539320a",
+        "date_utc": "02 Dec 2026, 07:13 UTC",
+        "day": "2026-12-02",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "95df8c9632af778960fceecc5351f4ba9323719c",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/95df8c9632af778960fceecc5351f4ba9323719c",
-        "date_utc": "01 Dec 2026, 16:34 UTC",
-        "day": "2026-12-01",
-        "title": "Publish Erasmus Mundus 2027 roundup guide"
+        "sha": "62f2166157a183e688b4b96e97a8d2ffadc302af",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/62f2166157a183e688b4b96e97a8d2ffadc302af",
+        "date_utc": "02 Dec 2026, 07:13 UTC",
+        "day": "2026-12-02",
+        "title": "Vidya Samunnathi: reword closing section heading"
       },
       {
-        "sha": "0c1d4902f645b3bf8a45e4a16bf709d627fb59db",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0c1d4902f645b3bf8a45e4a16bf709d627fb59db",
-        "date_utc": "01 Dec 2026, 15:17 UTC",
-        "day": "2026-12-01",
-        "title": "Record Telegram publishing state"
+        "sha": "9d7aa2371e3372c71f24abbf6fe666f0eeef6b43",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/9d7aa2371e3372c71f24abbf6fe666f0eeef6b43",
+        "date_utc": "02 Dec 2026, 07:10 UTC",
+        "day": "2026-12-02",
+        "title": "Publish Vidya Samunnathi scholarship guide"
       }
     ],
-    "commit_total": 272,
+    "commit_total": 260,
     "calendar": [
-      {
-        "date": "2026-09-02",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-03",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-12-01",
         "level": 1,
         "count": 4
+      },
+      {
+        "date": "2026-12-02",
+        "level": 1,
+        "count": 43
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
