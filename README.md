@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 769 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 772 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/vidya-samunnathi-scholarship-2026-27-kerala-high-school-degree-pg-phd-5-december-guide.html">Vidya Samunnathi Scholarship 2026-27: Kerala, ₹2,500 to ₹25,000, last date extended to 5 December</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html">Kerala ration card entitlement: check it on the AePDS portal</a><br>
-<a href="https://aicon-hub.github.io/posts/samraksha-portal-registration-licence-permit-holders-15-december-guide.html">Samraksha portal: licence and permit holders must register by 15 December</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html">India Post Dhai Akhar letter competition: ₹50,000 national prize, last date 31 December</a><br>
+<a href="https://aicon-hub.github.io/posts/vidya-samunnathi-scholarship-2026-27-kerala-high-school-degree-pg-phd-5-december-guide.html">Vidya Samunnathi Scholarship 2026-27: Kerala, ₹2,500 to ₹25,000, last date extended to 5 December</a><br>
+<a href="https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html">Kerala ration card entitlement: check it on the AePDS portal</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>

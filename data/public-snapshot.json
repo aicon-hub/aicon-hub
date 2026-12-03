@@ -1,11 +1,15 @@
 {
-  "checked_at_utc": "2026-12-02 17:36 UTC",
-  "checked_at_ist": "02 Dec 2026, 11:06 PM IST",
-  "archive_entries": 769,
+  "checked_at_utc": "2026-12-03 19:41 UTC",
+  "checked_at_ist": "04 Dec 2026, 01:11 AM IST",
+  "archive_entries": 772,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
+    {
+      "title": "India Post Dhai Akhar letter competition: ₹50,000 national prize, last date 31 December",
+      "url": "https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html"
+    },
     {
       "title": "Vidya Samunnathi Scholarship 2026-27: Kerala, ₹2,500 to ₹25,000, last date extended to 5 December",
       "url": "https://aicon-hub.github.io/posts/vidya-samunnathi-scholarship-2026-27-kerala-high-school-degree-pg-phd-5-december-guide.html"
@@ -13,18 +17,10 @@
     {
       "title": "Kerala ration card entitlement: check it on the AePDS portal",
       "url": "https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html"
-    },
-    {
-      "title": "Samraksha portal: licence and permit holders must register by 15 December",
-      "url": "https://aicon-hub.github.io/posts/samraksha-portal-registration-licence-permit-holders-15-december-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-19",
-        "count": 19
-      },
       {
         "date": "2026-11-20",
         "count": 6
@@ -75,53 +71,52 @@
       },
       {
         "date": "2026-12-02",
-        "count": 29
+        "count": 33
+      },
+      {
+        "date": "2026-12-03",
+        "count": 9
       }
     ],
     "commits": [
       {
-        "sha": "b9a871a4deb3cda00efa4f9ac4fd2938e6ab8cc4",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b9a871a4deb3cda00efa4f9ac4fd2938e6ab8cc4",
-        "date_utc": "02 Dec 2026, 07:13 UTC",
-        "day": "2026-12-02",
+        "sha": "e9e2dd1293d03efa6f87d9ebed2ed6bd798ee632",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e9e2dd1293d03efa6f87d9ebed2ed6bd798ee632",
+        "date_utc": "03 Dec 2026, 11:06 UTC",
+        "day": "2026-12-03",
+        "title": "Rename Dhai Akhar open-facts section to Before you post"
+      },
+      {
+        "sha": "94b9d9e27dcfa6a84ee7236c9691fab88a4ff277",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/94b9d9e27dcfa6a84ee7236c9691fab88a4ff277",
+        "date_utc": "03 Dec 2026, 11:02 UTC",
+        "day": "2026-12-03",
+        "title": "theme.js: follow OS preference on first paint when no theme is saved"
+      },
+      {
+        "sha": "3976e7014bdafe58d54959fbd642006c14dcf152",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3976e7014bdafe58d54959fbd642006c14dcf152",
+        "date_utc": "03 Dec 2026, 10:53 UTC",
+        "day": "2026-12-03",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "f92e3b5ffc91c568ad3eb120d7d62443dfa99489",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f92e3b5ffc91c568ad3eb120d7d62443dfa99489",
-        "date_utc": "02 Dec 2026, 07:13 UTC",
-        "day": "2026-12-02",
+        "sha": "9dec02cb21ad657dcf2fa258983e98842476db57",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/9dec02cb21ad657dcf2fa258983e98842476db57",
+        "date_utc": "03 Dec 2026, 10:53 UTC",
+        "day": "2026-12-03",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "f30beb01bac4cc00ad9bf79c7d60e08a2539320a",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f30beb01bac4cc00ad9bf79c7d60e08a2539320a",
-        "date_utc": "02 Dec 2026, 07:13 UTC",
-        "day": "2026-12-02",
+        "sha": "e85678f262bba145da1f9b6713b537a2eb8ab4f4",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e85678f262bba145da1f9b6713b537a2eb8ab4f4",
+        "date_utc": "03 Dec 2026, 10:53 UTC",
+        "day": "2026-12-03",
         "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "62f2166157a183e688b4b96e97a8d2ffadc302af",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/62f2166157a183e688b4b96e97a8d2ffadc302af",
-        "date_utc": "02 Dec 2026, 07:13 UTC",
-        "day": "2026-12-02",
-        "title": "Vidya Samunnathi: reword closing section heading"
-      },
-      {
-        "sha": "9d7aa2371e3372c71f24abbf6fe666f0eeef6b43",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/9d7aa2371e3372c71f24abbf6fe666f0eeef6b43",
-        "date_utc": "02 Dec 2026, 07:10 UTC",
-        "day": "2026-12-02",
-        "title": "Publish Vidya Samunnathi scholarship guide"
       }
     ],
-    "commit_total": 260,
+    "commit_total": 254,
     "calendar": [
-      {
-        "date": "2026-09-03",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-04",
         "level": 0,
@@ -570,7 +565,12 @@
       {
         "date": "2026-12-02",
         "level": 1,
-        "count": 43
+        "count": 56
+      },
+      {
+        "date": "2026-12-03",
+        "level": 0,
+        "count": 0
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
