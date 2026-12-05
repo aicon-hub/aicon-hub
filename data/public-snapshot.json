@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-05 01:55 UTC",
-  "checked_at_ist": "05 Dec 2026, 07:25 AM IST",
+  "checked_at_utc": "2026-12-05 10:54 UTC",
+  "checked_at_ist": "05 Dec 2026, 04:24 PM IST",
   "archive_entries": 773,
   "homepage_status": 200,
   "stars": 2,
@@ -75,10 +75,31 @@
       },
       {
         "date": "2026-12-05",
-        "count": 1
+        "count": 4
       }
     ],
     "commits": [
+      {
+        "sha": "5655e6f389350c1d2a9149e2076ada5c16d4dd42",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5655e6f389350c1d2a9149e2076ada5c16d4dd42",
+        "date_utc": "05 Dec 2026, 05:48 UTC",
+        "day": "2026-12-05",
+        "title": "Add GA4 + GTM tags to remaining 97 article pages (all posts now tagged)"
+      },
+      {
+        "sha": "47d3b1dfed4a85c7dd9358d7f54b145cca354b74",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/47d3b1dfed4a85c7dd9358d7f54b145cca354b74",
+        "date_utc": "05 Dec 2026, 05:39 UTC",
+        "day": "2026-12-05",
+        "title": "Add GA4 (G-Y0GM7VRQNW) and GTM (GTM-M235QTGB) tags to home, posts index, privacy, terms and preview-2026 pages"
+      },
+      {
+        "sha": "84d1ff75878553a36e319e4b176cbde6518c41c3",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/84d1ff75878553a36e319e4b176cbde6518c41c3",
+        "date_utc": "05 Dec 2026, 02:12 UTC",
+        "day": "2026-12-05",
+        "title": "Elicit guide: scoped pricing correction (Academic/Industry tabs, Plus tier, yearly and monthly billing), rechecked 5 Dec"
+      },
       {
         "sha": "bb8ff09f388a5f05e64b2993060e759ff775f794",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bb8ff09f388a5f05e64b2993060e759ff775f794",
@@ -92,30 +113,9 @@
         "date_utc": "04 Dec 2026, 04:10 UTC",
         "day": "2026-12-04",
         "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "1d6bd00dacfd4ea523552078e50b9df63fb90444",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1d6bd00dacfd4ea523552078e50b9df63fb90444",
-        "date_utc": "04 Dec 2026, 04:10 UTC",
-        "day": "2026-12-04",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "07cccf78a4be2ff115e04345a9dc5ad7d3bf310b",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/07cccf78a4be2ff115e04345a9dc5ad7d3bf310b",
-        "date_utc": "04 Dec 2026, 04:10 UTC",
-        "day": "2026-12-04",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "ddbe8935b551d1cfeebfdac03595524a8ccb8eb7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ddbe8935b551d1cfeebfdac03595524a8ccb8eb7",
-        "date_utc": "04 Dec 2026, 03:41 UTC",
-        "day": "2026-12-04",
-        "title": "Restore Cyber Safe Yuva guide with extended 31 Dec deadline; remove dead VYUHAM'26 cards"
       }
     ],
-    "commit_total": 239,
+    "commit_total": 242,
     "calendar": [
       {
         "date": "2026-09-06",
