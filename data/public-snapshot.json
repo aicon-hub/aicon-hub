@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-04 19:16 UTC",
-  "checked_at_ist": "05 Dec 2026, 12:46 AM IST",
+  "checked_at_utc": "2026-12-05 01:55 UTC",
+  "checked_at_ist": "05 Dec 2026, 07:25 AM IST",
   "archive_entries": 773,
   "homepage_status": 200,
   "stars": 2,
@@ -21,10 +21,6 @@
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-21",
-        "count": 19
-      },
       {
         "date": "2026-11-22",
         "count": 36
@@ -76,9 +72,20 @@
       {
         "date": "2026-12-04",
         "count": 9
+      },
+      {
+        "date": "2026-12-05",
+        "count": 1
       }
     ],
     "commits": [
+      {
+        "sha": "bb8ff09f388a5f05e64b2993060e759ff775f794",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bb8ff09f388a5f05e64b2993060e759ff775f794",
+        "date_utc": "05 Dec 2026, 00:57 UTC",
+        "day": "2026-12-05",
+        "title": "AISSEE card: keep listed through late-fee window (expires 9 Dec)"
+      },
       {
         "sha": "2408880f50051223402086534e824e296c893eb2",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2408880f50051223402086534e824e296c893eb2",
@@ -106,22 +113,10 @@
         "date_utc": "04 Dec 2026, 03:41 UTC",
         "day": "2026-12-04",
         "title": "Restore Cyber Safe Yuva guide with extended 31 Dec deadline; remove dead VYUHAM'26 cards"
-      },
-      {
-        "sha": "256ac68b5e43306b87b4de1973c41afecfdf49f7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/256ac68b5e43306b87b4de1973c41afecfdf49f7",
-        "date_utc": "04 Dec 2026, 03:15 UTC",
-        "day": "2026-12-04",
-        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 257,
+    "commit_total": 239,
     "calendar": [
-      {
-        "date": "2026-09-05",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-06",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-12-04",
         "level": 1,
         "count": 8
+      },
+      {
+        "date": "2026-12-05",
+        "level": 0,
+        "count": 0
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
