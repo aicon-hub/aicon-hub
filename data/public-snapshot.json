@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-05 19:23 UTC",
-  "checked_at_ist": "06 Dec 2026, 12:53 AM IST",
-  "archive_entries": 773,
+  "checked_at_utc": "2026-12-06 01:46 UTC",
+  "checked_at_ist": "06 Dec 2026, 07:16 AM IST",
+  "archive_entries": 771,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
@@ -11,20 +11,16 @@
       "url": "https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html"
     },
     {
-      "title": "Vidya Samunnathi Scholarship 2026-27: Kerala, ₹2,500 to ₹25,000, last date extended to 5 December",
-      "url": "https://aicon-hub.github.io/posts/vidya-samunnathi-scholarship-2026-27-kerala-high-school-degree-pg-phd-5-december-guide.html"
-    },
-    {
       "title": "Kerala ration card entitlement: check it on the AePDS portal",
       "url": "https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html"
+    },
+    {
+      "title": "Samraksha portal: licence and permit holders must register by 15 December",
+      "url": "https://aicon-hub.github.io/posts/samraksha-portal-registration-licence-permit-holders-15-december-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-22",
-        "count": 36
-      },
       {
         "date": "2026-11-23",
         "count": 17
@@ -75,10 +71,21 @@
       },
       {
         "date": "2026-12-05",
-        "count": 4
+        "count": 5
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
       }
     ],
     "commits": [
+      {
+        "sha": "25e7bb59c6a4f2d335c2875a2fc1459635f62bee",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/25e7bb59c6a4f2d335c2875a2fc1459635f62bee",
+        "date_utc": "05 Dec 2026, 19:44 UTC",
+        "day": "2026-12-05",
+        "title": "Remove closed guides: Kerala minority ITC fee reimbursement and Vidya Samunnathi (closed 5 Dec, no extension)"
+      },
       {
         "sha": "5655e6f389350c1d2a9149e2076ada5c16d4dd42",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5655e6f389350c1d2a9149e2076ada5c16d4dd42",
@@ -106,22 +113,10 @@
         "date_utc": "05 Dec 2026, 00:57 UTC",
         "day": "2026-12-05",
         "title": "AISSEE card: keep listed through late-fee window (expires 9 Dec)"
-      },
-      {
-        "sha": "2408880f50051223402086534e824e296c893eb2",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2408880f50051223402086534e824e296c893eb2",
-        "date_utc": "04 Dec 2026, 04:10 UTC",
-        "day": "2026-12-04",
-        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 242,
+    "commit_total": 207,
     "calendar": [
-      {
-        "date": "2026-09-06",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-07",
         "level": 0,
@@ -569,6 +564,11 @@
       },
       {
         "date": "2026-12-05",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-06",
         "level": 0,
         "count": 0
       }
