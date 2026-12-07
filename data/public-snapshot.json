@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-06 19:23 UTC",
-  "checked_at_ist": "07 Dec 2026, 12:53 AM IST",
-  "archive_entries": 771,
+  "checked_at_utc": "2026-12-07 01:56 UTC",
+  "checked_at_ist": "07 Dec 2026, 07:26 AM IST",
+  "archive_entries": 770,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
@@ -21,10 +21,6 @@
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-23",
-        "count": 17
-      },
       {
         "date": "2026-11-24",
         "count": 24
@@ -76,9 +72,20 @@
       {
         "date": "2026-12-06",
         "count": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1
       }
     ],
     "commits": [
+      {
+        "sha": "1f5a4fdf9a5ad43a069dd0ceb56188b79413c3a0",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1f5a4fdf9a5ad43a069dd0ceb56188b79413c3a0",
+        "date_utc": "07 Dec 2026, 00:52 UTC",
+        "day": "2026-12-07",
+        "title": "Remove closed guide: Jago Grahak Jago reel challenge (closed 6 Dec 23:45 IST per MyGov, not extended)"
+      },
       {
         "sha": "25e7bb59c6a4f2d335c2875a2fc1459635f62bee",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/25e7bb59c6a4f2d335c2875a2fc1459635f62bee",
@@ -106,22 +113,10 @@
         "date_utc": "05 Dec 2026, 02:12 UTC",
         "day": "2026-12-05",
         "title": "Elicit guide: scoped pricing correction (Academic/Industry tabs, Plus tier, yearly and monthly billing), rechecked 5 Dec"
-      },
-      {
-        "sha": "bb8ff09f388a5f05e64b2993060e759ff775f794",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bb8ff09f388a5f05e64b2993060e759ff775f794",
-        "date_utc": "05 Dec 2026, 00:57 UTC",
-        "day": "2026-12-05",
-        "title": "AISSEE card: keep listed through late-fee window (expires 9 Dec)"
       }
     ],
-    "commit_total": 207,
+    "commit_total": 191,
     "calendar": [
-      {
-        "date": "2026-09-07",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-08",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-12-06",
         "level": 1,
         "count": 8
+      },
+      {
+        "date": "2026-12-07",
+        "level": 0,
+        "count": 0
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
