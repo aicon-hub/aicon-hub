@@ -1,11 +1,15 @@
 {
-  "checked_at_utc": "2026-12-07 11:46 UTC",
-  "checked_at_ist": "07 Dec 2026, 05:16 PM IST",
+  "checked_at_utc": "2026-12-08 02:19 UTC",
+  "checked_at_ist": "08 Dec 2026, 07:49 AM IST",
   "archive_entries": 770,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
+    {
+      "title": "Exam Prep Karo: free JEE Main crash course, NEET and UGC NET mock tests from the Ministry of Education",
+      "url": "https://aicon-hub.github.io/posts/exam-prep-karo-free-jee-main-crash-course-neet-ugc-net-mock-tests-guide.html"
+    },
     {
       "title": "India Post Dhai Akhar letter competition: ₹50,000 national prize, last date 31 December",
       "url": "https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html"
@@ -13,18 +17,10 @@
     {
       "title": "Kerala ration card entitlement: check it on the AePDS portal",
       "url": "https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html"
-    },
-    {
-      "title": "Samraksha portal: licence and permit holders must register by 15 December",
-      "url": "https://aicon-hub.github.io/posts/samraksha-portal-registration-licence-permit-holders-15-december-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-24",
-        "count": 24
-      },
       {
         "date": "2026-11-25",
         "count": 14
@@ -75,53 +71,52 @@
       },
       {
         "date": "2026-12-07",
-        "count": 2
+        "count": 3
+      },
+      {
+        "date": "2026-12-08",
+        "count": 6
       }
     ],
     "commits": [
       {
-        "sha": "39bee97cb6493b9b8658d5c8dc77cf9daa4514cd",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/39bee97cb6493b9b8658d5c8dc77cf9daa4514cd",
-        "date_utc": "07 Dec 2026, 02:10 UTC",
-        "day": "2026-12-07",
-        "title": "Entire guide: remove outdated US$100 trial credit, document prepaid credit terms and waitlist access, dateModified 2026-12-07"
+        "sha": "ea954634636d6a38cefce31191b170e1060d115f",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ea954634636d6a38cefce31191b170e1060d115f",
+        "date_utc": "08 Dec 2026, 02:16 UTC",
+        "day": "2026-12-08",
+        "title": "Fix EPFO PF balance guides: replace dead EPFO links with live official pages, trim claims only the old PDF supported, add 8 Dec 2026 update"
       },
       {
-        "sha": "1f5a4fdf9a5ad43a069dd0ceb56188b79413c3a0",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1f5a4fdf9a5ad43a069dd0ceb56188b79413c3a0",
-        "date_utc": "07 Dec 2026, 00:52 UTC",
-        "day": "2026-12-07",
-        "title": "Remove closed guide: Jago Grahak Jago reel challenge (closed 6 Dec 23:45 IST per MyGov, not extended)"
+        "sha": "1a39786be95fb3556f4d96d7d8e381253ab28a0b",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1a39786be95fb3556f4d96d7d8e381253ab28a0b",
+        "date_utc": "08 Dec 2026, 02:04 UTC",
+        "day": "2026-12-08",
+        "title": "Fix numbered step lists overlapping text on mobile (26 guides): force step padding over shared .post li rule"
       },
       {
-        "sha": "25e7bb59c6a4f2d335c2875a2fc1459635f62bee",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/25e7bb59c6a4f2d335c2875a2fc1459635f62bee",
-        "date_utc": "05 Dec 2026, 19:44 UTC",
-        "day": "2026-12-05",
-        "title": "Remove closed guides: Kerala minority ITC fee reimbursement and Vidya Samunnathi (closed 5 Dec, no extension)"
+        "sha": "0eaa431e66fbb65a6a1e77ebe5d60ec50de10607",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0eaa431e66fbb65a6a1e77ebe5d60ec50de10607",
+        "date_utc": "08 Dec 2026, 01:45 UTC",
+        "day": "2026-12-08",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "5655e6f389350c1d2a9149e2076ada5c16d4dd42",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5655e6f389350c1d2a9149e2076ada5c16d4dd42",
-        "date_utc": "05 Dec 2026, 05:48 UTC",
-        "day": "2026-12-05",
-        "title": "Add GA4 + GTM tags to remaining 97 article pages (all posts now tagged)"
+        "sha": "b86c2e918da4e2357351190065fb1131aa0eec6f",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b86c2e918da4e2357351190065fb1131aa0eec6f",
+        "date_utc": "08 Dec 2026, 01:45 UTC",
+        "day": "2026-12-08",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "47d3b1dfed4a85c7dd9358d7f54b145cca354b74",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/47d3b1dfed4a85c7dd9358d7f54b145cca354b74",
-        "date_utc": "05 Dec 2026, 05:39 UTC",
-        "day": "2026-12-05",
-        "title": "Add GA4 (G-Y0GM7VRQNW) and GTM (GTM-M235QTGB) tags to home, posts index, privacy, terms and preview-2026 pages"
+        "sha": "e4975dbecda9a5009556ff27c96ede806c635884",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e4975dbecda9a5009556ff27c96ede806c635884",
+        "date_utc": "08 Dec 2026, 01:45 UTC",
+        "day": "2026-12-08",
+        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 192,
+    "commit_total": 175,
     "calendar": [
-      {
-        "date": "2026-09-08",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-09",
         "level": 0,
@@ -569,6 +564,11 @@
       },
       {
         "date": "2026-12-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-08",
         "level": 0,
         "count": 0
       }

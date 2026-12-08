@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html">India Post Dhai Akhar letter competition: ₹50,000 national prize, last date 31 December</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html">Kerala ration card entitlement: check it on the AePDS portal</a><br>
-<a href="https://aicon-hub.github.io/posts/samraksha-portal-registration-licence-permit-holders-15-december-guide.html">Samraksha portal: licence and permit holders must register by 15 December</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/exam-prep-karo-free-jee-main-crash-course-neet-ugc-net-mock-tests-guide.html">Exam Prep Karo: free JEE Main crash course, NEET and UGC NET mock tests from the Ministry of Education</a><br>
+<a href="https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html">India Post Dhai Akhar letter competition: ₹50,000 national prize, last date 31 December</a><br>
+<a href="https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html">Kerala ration card entitlement: check it on the AePDS portal</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
