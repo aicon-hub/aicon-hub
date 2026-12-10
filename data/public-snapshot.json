@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-10 04:18 UTC",
-  "checked_at_ist": "10 Dec 2026, 09:48 AM IST",
-  "archive_entries": 768,
+  "checked_at_utc": "2026-12-10 19:53 UTC",
+  "checked_at_ist": "11 Dec 2026, 01:23 AM IST",
+  "archive_entries": 775,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "Exam Prep Karo: free JEE Main crash course, NEET and UGC NET mock tests from the Ministry of Education",
-      "url": "https://aicon-hub.github.io/posts/exam-prep-karo-free-jee-main-crash-course-neet-ugc-net-mock-tests-guide.html"
+      "title": "NORKA Roots Directors Scholarship 2026-27: ₹15,000 for children of Pravasi Malayalis",
+      "url": "https://aicon-hub.github.io/posts/norka-roots-directors-scholarship-2026-27-rs-15000-children-of-pravasi-malayalis-guide.html"
     },
     {
-      "title": "India Post Dhai Akhar letter competition: ₹50,000 national prize, last date 31 December",
-      "url": "https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html"
+      "title": "Kudumbashree Vlogs and Reels Contest 2026: ₹50,000 first prize, entries close 6 January",
+      "url": "https://aicon-hub.github.io/posts/kudumbashree-vlogs-reels-contest-2026-50000-first-prize-6-january-guide.html"
     },
     {
-      "title": "Kerala ration card entitlement: check it on the AePDS portal",
-      "url": "https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html"
+      "title": "Kerala Assembly quiz competition 2027: ₹5,000 first prize in each category, register by 25 December",
+      "url": "https://aicon-hub.github.io/posts/klilf-2027-quiz-competition-kerala-assembly-5000-first-prize-register-by-25-december-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-10",
-        "count": 1
+        "count": 36
       }
     ],
     "commits": [
       {
-        "sha": "90e0c2b9fd3636bcef0f2aa7962a78722abb9f69",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/90e0c2b9fd3636bcef0f2aa7962a78722abb9f69",
-        "date_utc": "10 Dec 2026, 02:09 UTC",
+        "sha": "8099deb7ab1e5f25dafeb2114a126f4213e39b8a",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8099deb7ab1e5f25dafeb2114a126f4213e39b8a",
+        "date_utc": "10 Dec 2026, 16:20 UTC",
         "day": "2026-12-10",
-        "title": "Update Exa Agent Ultra guide: pricing page now uses same effort names as API docs (10 Dec 2026)"
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "7af27d80cc7afb2eb430ed3989f3536807750202",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7af27d80cc7afb2eb430ed3989f3536807750202",
-        "date_utc": "09 Dec 2026, 19:55 UTC",
-        "day": "2026-12-09",
-        "title": "Remove expired AISSEE 2027 guide (applications closed 9 Dec 2026, no extension)"
+        "sha": "bfa6cd18122351b6f11620f61e262462ab5c5488",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bfa6cd18122351b6f11620f61e262462ab5c5488",
+        "date_utc": "10 Dec 2026, 16:20 UTC",
+        "day": "2026-12-10",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "bea7e93d3cddda3706ded765aae6bf3883fac513",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bea7e93d3cddda3706ded765aae6bf3883fac513",
-        "date_utc": "09 Dec 2026, 12:49 UTC",
-        "day": "2026-12-09",
-        "title": "Remove expired Tata Trusts medical and healthcare merit scholarship guide (closed 9 Dec 2026, no extension on official page)"
+        "sha": "8f72438af0ac05369d7dc91ccf5511922ee14c2c",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8f72438af0ac05369d7dc91ccf5511922ee14c2c",
+        "date_utc": "10 Dec 2026, 16:20 UTC",
+        "day": "2026-12-10",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "ea954634636d6a38cefce31191b170e1060d115f",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ea954634636d6a38cefce31191b170e1060d115f",
-        "date_utc": "08 Dec 2026, 02:16 UTC",
-        "day": "2026-12-08",
-        "title": "Fix EPFO PF balance guides: replace dead EPFO links with live official pages, trim claims only the old PDF supported, add 8 Dec 2026 update"
+        "sha": "e35b127bcd8ec43f1dbc42e012b29f6112a98c60",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e35b127bcd8ec43f1dbc42e012b29f6112a98c60",
+        "date_utc": "10 Dec 2026, 16:12 UTC",
+        "day": "2026-12-10",
+        "title": "Add NORKA Roots Directors Scholarship 2026-27 guide"
       },
       {
-        "sha": "1a39786be95fb3556f4d96d7d8e381253ab28a0b",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1a39786be95fb3556f4d96d7d8e381253ab28a0b",
-        "date_utc": "08 Dec 2026, 02:04 UTC",
-        "day": "2026-12-08",
-        "title": "Fix numbered step lists overlapping text on mobile (26 guides): force step padding over shared .post li rule"
+        "sha": "f6c8bde51ec77443d7ab4a02f8c654c2f2c2d201",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f6c8bde51ec77443d7ab4a02f8c654c2f2c2d201",
+        "date_utc": "10 Dec 2026, 14:00 UTC",
+        "day": "2026-12-10",
+        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 152,
+    "commit_total": 187,
     "calendar": [
       {
         "date": "2026-09-11",

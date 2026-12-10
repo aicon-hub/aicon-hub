@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 768 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 775 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/exam-prep-karo-free-jee-main-crash-course-neet-ugc-net-mock-tests-guide.html">Exam Prep Karo: free JEE Main crash course, NEET and UGC NET mock tests from the Ministry of Education</a><br>
-<a href="https://aicon-hub.github.io/posts/india-post-dhai-akhar-letter-writing-competition-2026-27-50000-31-december-guide.html">India Post Dhai Akhar letter competition: ₹50,000 national prize, last date 31 December</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-ration-card-entitlement-check-epos-aepds-guide.html">Kerala ration card entitlement: check it on the AePDS portal</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/norka-roots-directors-scholarship-2026-27-rs-15000-children-of-pravasi-malayalis-guide.html">NORKA Roots Directors Scholarship 2026-27: ₹15,000 for children of Pravasi Malayalis</a><br>
+<a href="https://aicon-hub.github.io/posts/kudumbashree-vlogs-reels-contest-2026-50000-first-prize-6-january-guide.html">Kudumbashree Vlogs and Reels Contest 2026: ₹50,000 first prize, entries close 6 January</a><br>
+<a href="https://aicon-hub.github.io/posts/klilf-2027-quiz-competition-kerala-assembly-5000-first-prize-register-by-25-december-guide.html">Kerala Assembly quiz competition 2027: ₹5,000 first prize in each category, register by 25 December</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
