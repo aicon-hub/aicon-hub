@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-09 12:56 UTC",
-  "checked_at_ist": "09 Dec 2026, 06:26 PM IST",
-  "archive_entries": 769,
+  "checked_at_utc": "2026-12-10 04:18 UTC",
+  "checked_at_ist": "10 Dec 2026, 09:48 AM IST",
+  "archive_entries": 768,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
@@ -21,10 +21,6 @@
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-26",
-        "count": 12
-      },
       {
         "date": "2026-11-27",
         "count": 6
@@ -75,10 +71,28 @@
       },
       {
         "date": "2026-12-09",
+        "count": 2
+      },
+      {
+        "date": "2026-12-10",
         "count": 1
       }
     ],
     "commits": [
+      {
+        "sha": "90e0c2b9fd3636bcef0f2aa7962a78722abb9f69",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/90e0c2b9fd3636bcef0f2aa7962a78722abb9f69",
+        "date_utc": "10 Dec 2026, 02:09 UTC",
+        "day": "2026-12-10",
+        "title": "Update Exa Agent Ultra guide: pricing page now uses same effort names as API docs (10 Dec 2026)"
+      },
+      {
+        "sha": "7af27d80cc7afb2eb430ed3989f3536807750202",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7af27d80cc7afb2eb430ed3989f3536807750202",
+        "date_utc": "09 Dec 2026, 19:55 UTC",
+        "day": "2026-12-09",
+        "title": "Remove expired AISSEE 2027 guide (applications closed 9 Dec 2026, no extension)"
+      },
       {
         "sha": "bea7e93d3cddda3706ded765aae6bf3883fac513",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bea7e93d3cddda3706ded765aae6bf3883fac513",
@@ -99,29 +113,10 @@
         "date_utc": "08 Dec 2026, 02:04 UTC",
         "day": "2026-12-08",
         "title": "Fix numbered step lists overlapping text on mobile (26 guides): force step padding over shared .post li rule"
-      },
-      {
-        "sha": "0eaa431e66fbb65a6a1e77ebe5d60ec50de10607",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0eaa431e66fbb65a6a1e77ebe5d60ec50de10607",
-        "date_utc": "08 Dec 2026, 01:45 UTC",
-        "day": "2026-12-08",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "b86c2e918da4e2357351190065fb1131aa0eec6f",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b86c2e918da4e2357351190065fb1131aa0eec6f",
-        "date_utc": "08 Dec 2026, 01:45 UTC",
-        "day": "2026-12-08",
-        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 162,
+    "commit_total": 152,
     "calendar": [
-      {
-        "date": "2026-09-10",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-11",
         "level": 0,
@@ -569,6 +564,11 @@
       },
       {
         "date": "2026-12-09",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-10",
         "level": 0,
         "count": 0
       }
