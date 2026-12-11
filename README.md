@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/norka-roots-directors-scholarship-2026-27-rs-15000-children-of-pravasi-malayalis-guide.html">NORKA Roots Directors Scholarship 2026-27: ₹15,000 for children of Pravasi Malayalis</a><br>
-<a href="https://aicon-hub.github.io/posts/kudumbashree-vlogs-reels-contest-2026-50000-first-prize-6-january-guide.html">Kudumbashree Vlogs and Reels Contest 2026: ₹50,000 first prize, entries close 6 January</a><br>
-<a href="https://aicon-hub.github.io/posts/klilf-2027-quiz-competition-kerala-assembly-5000-first-prize-register-by-25-december-guide.html">Kerala Assembly quiz competition 2027: ₹5,000 first prize in each category, register by 25 December</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/kerala-minority-welfare-civil-service-fee-reimbursement-2026-27-apply-by-14-december-guide.html">Kerala pays back up to ₹20,000 of civil service coaching fees, and ₹10,000 of hostel fees</a><br>
+<a href="https://aicon-hub.github.io/posts/icar-national-talent-scholarship-2026-27-rs-3000-a-month-agriculture-students-nsp-window-closes-31-december-guide.html">ICAR National Talent Scholarship 2026-27: ₹3,000 a month for agriculture students, NSP window closes 31 December</a><br>
+<a href="https://aicon-hub.github.io/posts/cmmsp-2026-27-kerala-fisheries-subsidy-pond-cage-aquaponics-apply-guide.html">Matsya Samriddhi 2026-27: Kerala&#x27;s fish farming subsidy, and the paper form it wants</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>

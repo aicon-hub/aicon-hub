@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2026-12-10 19:53 UTC",
-  "checked_at_ist": "11 Dec 2026, 01:23 AM IST",
+  "checked_at_utc": "2026-12-11 10:24 UTC",
+  "checked_at_ist": "11 Dec 2026, 03:54 PM IST",
   "archive_entries": 775,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "NORKA Roots Directors Scholarship 2026-27: ₹15,000 for children of Pravasi Malayalis",
-      "url": "https://aicon-hub.github.io/posts/norka-roots-directors-scholarship-2026-27-rs-15000-children-of-pravasi-malayalis-guide.html"
+      "title": "Kerala pays back up to ₹20,000 of civil service coaching fees, and ₹10,000 of hostel fees",
+      "url": "https://aicon-hub.github.io/posts/kerala-minority-welfare-civil-service-fee-reimbursement-2026-27-apply-by-14-december-guide.html"
     },
     {
-      "title": "Kudumbashree Vlogs and Reels Contest 2026: ₹50,000 first prize, entries close 6 January",
-      "url": "https://aicon-hub.github.io/posts/kudumbashree-vlogs-reels-contest-2026-50000-first-prize-6-january-guide.html"
+      "title": "ICAR National Talent Scholarship 2026-27: ₹3,000 a month for agriculture students, NSP window closes 31 December",
+      "url": "https://aicon-hub.github.io/posts/icar-national-talent-scholarship-2026-27-rs-3000-a-month-agriculture-students-nsp-window-closes-31-december-guide.html"
     },
     {
-      "title": "Kerala Assembly quiz competition 2027: ₹5,000 first prize in each category, register by 25 December",
-      "url": "https://aicon-hub.github.io/posts/klilf-2027-quiz-competition-kerala-assembly-5000-first-prize-register-by-25-december-guide.html"
+      "title": "Matsya Samriddhi 2026-27: Kerala's fish farming subsidy, and the paper form it wants",
+      "url": "https://aicon-hub.github.io/posts/cmmsp-2026-27-kerala-fisheries-subsidy-pond-cage-aquaponics-apply-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-27",
-        "count": 6
-      },
       {
         "date": "2026-11-28",
         "count": 11
@@ -75,53 +71,52 @@
       },
       {
         "date": "2026-12-10",
-        "count": 36
+        "count": 38
+      },
+      {
+        "date": "2026-12-11",
+        "count": 21
       }
     ],
     "commits": [
       {
-        "sha": "8099deb7ab1e5f25dafeb2114a126f4213e39b8a",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8099deb7ab1e5f25dafeb2114a126f4213e39b8a",
-        "date_utc": "10 Dec 2026, 16:20 UTC",
-        "day": "2026-12-10",
+        "sha": "1016e7fe72071b17f3afe2a67f0946df21f3ad93",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1016e7fe72071b17f3afe2a67f0946df21f3ad93",
+        "date_utc": "11 Dec 2026, 10:22 UTC",
+        "day": "2026-12-11",
+        "title": "Add Kerala e-grantz post-matric scholarship 2026-27 guide (three extended dates to February 2027)"
+      },
+      {
+        "sha": "dc6f34c11a3a7c41c5124f0419cdea19a17183ba",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/dc6f34c11a3a7c41c5124f0419cdea19a17183ba",
+        "date_utc": "11 Dec 2026, 09:06 UTC",
+        "day": "2026-12-11",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "bfa6cd18122351b6f11620f61e262462ab5c5488",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bfa6cd18122351b6f11620f61e262462ab5c5488",
-        "date_utc": "10 Dec 2026, 16:20 UTC",
-        "day": "2026-12-10",
+        "sha": "8bfdd579ff9c57429f6a42a3c88778538120f3be",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8bfdd579ff9c57429f6a42a3c88778538120f3be",
+        "date_utc": "11 Dec 2026, 09:06 UTC",
+        "day": "2026-12-11",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "8f72438af0ac05369d7dc91ccf5511922ee14c2c",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8f72438af0ac05369d7dc91ccf5511922ee14c2c",
-        "date_utc": "10 Dec 2026, 16:20 UTC",
-        "day": "2026-12-10",
+        "sha": "a1f57bf88a290c71ca5c241bbe5609c99a935341",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a1f57bf88a290c71ca5c241bbe5609c99a935341",
+        "date_utc": "11 Dec 2026, 09:06 UTC",
+        "day": "2026-12-11",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "e35b127bcd8ec43f1dbc42e012b29f6112a98c60",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e35b127bcd8ec43f1dbc42e012b29f6112a98c60",
-        "date_utc": "10 Dec 2026, 16:12 UTC",
-        "day": "2026-12-10",
-        "title": "Add NORKA Roots Directors Scholarship 2026-27 guide"
-      },
-      {
-        "sha": "f6c8bde51ec77443d7ab4a02f8c654c2f2c2d201",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f6c8bde51ec77443d7ab4a02f8c654c2f2c2d201",
-        "date_utc": "10 Dec 2026, 14:00 UTC",
-        "day": "2026-12-10",
-        "title": "Record Telegram publishing state"
+        "sha": "007a1b7ad03f45fcccf0e234cbf6f644404153a2",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/007a1b7ad03f45fcccf0e234cbf6f644404153a2",
+        "date_utc": "11 Dec 2026, 08:59 UTC",
+        "day": "2026-12-11",
+        "title": "Add Kerala Minority Welfare civil service fee reimbursement 2026-27 guide (three dates to 17 December)"
       }
     ],
-    "commit_total": 187,
+    "commit_total": 204,
     "calendar": [
-      {
-        "date": "2026-09-11",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-12",
         "level": 0,
@@ -569,6 +564,11 @@
       },
       {
         "date": "2026-12-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-11",
         "level": 0,
         "count": 0
       }
