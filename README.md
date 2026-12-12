@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 779 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 781 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/udyam-registration-free-msme-aadhaar-pan-gstin-new-limits-april-2025-guide.html">Udyam registration is free and needs only Aadhaar and PAN, and people are still paying agents for it</a><br>
-<a href="https://aicon-hub.github.io/posts/pan-card-instant-e-pan-free-correction-reprint-fees-forms-2026-guide.html">A PAN card is free if you have Aadhaar, and every other PAN job has a published fee</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-post-matric-scholarship-oec-obc-deadlines-extended-january-february-2027-egrantz-guide.html">Three Kerala scholarship deadlines moved into 2027, and the form goes on e-grantz</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/icar-pg-scholarship-2026-27-rs-12640-month-masters-aieea-pg-nsp-31-december-guide.html">ICAR PG scholarship 2026-27: Rs 12,640 a month for Master&#x27;s students, apply on NSP by 31 December</a><br>
+<a href="https://aicon-hub.github.io/posts/kerala-property-sale-deed-stamp-duty-registration-fee-guide.html">A sale deed in Kerala costs 8% stamp duty and 2% registration fee</a><br>
+<a href="https://aicon-hub.github.io/posts/udyam-registration-free-msme-aadhaar-pan-gstin-new-limits-april-2025-guide.html">Udyam registration is free and needs only Aadhaar and PAN, and people are still paying agents for it</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>

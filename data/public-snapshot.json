@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-12 04:20 UTC",
-  "checked_at_ist": "12 Dec 2026, 09:50 AM IST",
-  "archive_entries": 779,
+  "checked_at_utc": "2026-12-12 19:52 UTC",
+  "checked_at_ist": "13 Dec 2026, 01:22 AM IST",
+  "archive_entries": 781,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
+      "title": "ICAR PG scholarship 2026-27: Rs 12,640 a month for Master's students, apply on NSP by 31 December",
+      "url": "https://aicon-hub.github.io/posts/icar-pg-scholarship-2026-27-rs-12640-month-masters-aieea-pg-nsp-31-december-guide.html"
+    },
+    {
+      "title": "A sale deed in Kerala costs 8% stamp duty and 2% registration fee",
+      "url": "https://aicon-hub.github.io/posts/kerala-property-sale-deed-stamp-duty-registration-fee-guide.html"
+    },
+    {
       "title": "Udyam registration is free and needs only Aadhaar and PAN, and people are still paying agents for it",
       "url": "https://aicon-hub.github.io/posts/udyam-registration-free-msme-aadhaar-pan-gstin-new-limits-april-2025-guide.html"
-    },
-    {
-      "title": "A PAN card is free if you have Aadhaar, and every other PAN job has a published fee",
-      "url": "https://aicon-hub.github.io/posts/pan-card-instant-e-pan-free-correction-reprint-fees-forms-2026-guide.html"
-    },
-    {
-      "title": "Three Kerala scholarship deadlines moved into 2027, and the form goes on e-grantz",
-      "url": "https://aicon-hub.github.io/posts/kerala-post-matric-scholarship-oec-obc-deadlines-extended-january-february-2027-egrantz-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-12",
-        "count": 8
+        "count": 20
       }
     ],
     "commits": [
       {
-        "sha": "c63a7945ccb14738b7fea7b238847a86f305eadb",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c63a7945ccb14738b7fea7b238847a86f305eadb",
-        "date_utc": "12 Dec 2026, 02:21 UTC",
+        "sha": "cfff2ca12557f3845e7eba71edddd2ab2452c336",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cfff2ca12557f3845e7eba71edddd2ab2452c336",
+        "date_utc": "12 Dec 2026, 15:46 UTC",
         "day": "2026-12-12",
-        "title": "Ezgif: fix one-developer leftover and privacy double negative"
+        "title": "ICAR PG guide: replace leftover NTS structured data with the PG Article block"
       },
       {
-        "sha": "e96ed7cf815667e14a5b84dbbe17756257af29eb",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e96ed7cf815667e14a5b84dbbe17756257af29eb",
-        "date_utc": "12 Dec 2026, 02:16 UTC",
-        "day": "2026-12-12",
-        "title": "Learner licence card: show Updated 12 December 2026"
-      },
-      {
-        "sha": "c4bf0737371dfb6b07b1a5024ed881c9fa8bcf5f",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c4bf0737371dfb6b07b1a5024ed881c9fa8bcf5f",
-        "date_utc": "12 Dec 2026, 02:14 UTC",
+        "sha": "e2c314e7118ec8edc845f5ec9d6e9cbc851b53f1",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e2c314e7118ec8edc845f5ec9d6e9cbc851b53f1",
+        "date_utc": "12 Dec 2026, 15:43 UTC",
         "day": "2026-12-12",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "f11c48c69f750767884d06bf2718e5fae7c92cae",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f11c48c69f750767884d06bf2718e5fae7c92cae",
-        "date_utc": "12 Dec 2026, 02:14 UTC",
+        "sha": "61931e60cfc34b15e44d7d454e6b771612425101",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/61931e60cfc34b15e44d7d454e6b771612425101",
+        "date_utc": "12 Dec 2026, 15:43 UTC",
         "day": "2026-12-12",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "5a48f7b0d42c7484e9d0801f542bcd76962e2fdd",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5a48f7b0d42c7484e9d0801f542bcd76962e2fdd",
-        "date_utc": "12 Dec 2026, 02:14 UTC",
+        "sha": "91c3f10d1e06aa1b2a72bb4d7e7a0330f27c649b",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/91c3f10d1e06aa1b2a72bb4d7e7a0330f27c649b",
+        "date_utc": "12 Dec 2026, 15:43 UTC",
+        "day": "2026-12-12",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "0fbc4d7c83301eadad270da242b7db459eb5d747",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0fbc4d7c83301eadad270da242b7db459eb5d747",
+        "date_utc": "12 Dec 2026, 15:43 UTC",
         "day": "2026-12-12",
         "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 223,
+    "commit_total": 235,
     "calendar": [
       {
         "date": "2026-09-13",
@@ -400,7 +400,7 @@
       {
         "date": "2026-11-08",
         "level": 1,
-        "count": 29
+        "count": 27
       },
       {
         "date": "2026-11-09",
@@ -415,12 +415,12 @@
       {
         "date": "2026-11-11",
         "level": 1,
-        "count": 8
+        "count": 13
       },
       {
         "date": "2026-11-12",
         "level": 1,
-        "count": 2
+        "count": 4
       },
       {
         "date": "2026-11-13",
@@ -435,12 +435,12 @@
       {
         "date": "2026-11-15",
         "level": 1,
-        "count": 1
+        "count": 4
       },
       {
         "date": "2026-11-16",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-11-17",
@@ -449,8 +449,8 @@
       },
       {
         "date": "2026-11-18",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-11-19",
@@ -480,12 +480,12 @@
       {
         "date": "2026-11-24",
         "level": 1,
-        "count": 1
+        "count": 7
       },
       {
         "date": "2026-11-25",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 21
       },
       {
         "date": "2026-11-26",
@@ -495,22 +495,22 @@
       {
         "date": "2026-11-27",
         "level": 1,
-        "count": 51
+        "count": 66
       },
       {
         "date": "2026-11-28",
         "level": 2,
-        "count": 128
+        "count": 136
       },
       {
         "date": "2026-11-29",
         "level": 1,
-        "count": 1
+        "count": 3
       },
       {
         "date": "2026-11-30",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 2
       },
       {
         "date": "2026-12-01",
@@ -520,7 +520,7 @@
       {
         "date": "2026-12-02",
         "level": 1,
-        "count": 56
+        "count": 58
       },
       {
         "date": "2026-12-03",
@@ -549,13 +549,13 @@
       },
       {
         "date": "2026-12-08",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 4
       },
       {
         "date": "2026-12-09",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 2
       },
       {
         "date": "2026-12-10",
@@ -565,12 +565,12 @@
       {
         "date": "2026-12-11",
         "level": 1,
-        "count": 8
+        "count": 12
       },
       {
         "date": "2026-12-12",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 18
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
