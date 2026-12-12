@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 775 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 779 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/kerala-minority-welfare-civil-service-fee-reimbursement-2026-27-apply-by-14-december-guide.html">Kerala pays back up to ₹20,000 of civil service coaching fees, and ₹10,000 of hostel fees</a><br>
-<a href="https://aicon-hub.github.io/posts/icar-national-talent-scholarship-2026-27-rs-3000-a-month-agriculture-students-nsp-window-closes-31-december-guide.html">ICAR National Talent Scholarship 2026-27: ₹3,000 a month for agriculture students, NSP window closes 31 December</a><br>
-<a href="https://aicon-hub.github.io/posts/cmmsp-2026-27-kerala-fisheries-subsidy-pond-cage-aquaponics-apply-guide.html">Matsya Samriddhi 2026-27: Kerala&#x27;s fish farming subsidy, and the paper form it wants</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/udyam-registration-free-msme-aadhaar-pan-gstin-new-limits-april-2025-guide.html">Udyam registration is free and needs only Aadhaar and PAN, and people are still paying agents for it</a><br>
+<a href="https://aicon-hub.github.io/posts/pan-card-instant-e-pan-free-correction-reprint-fees-forms-2026-guide.html">A PAN card is free if you have Aadhaar, and every other PAN job has a published fee</a><br>
+<a href="https://aicon-hub.github.io/posts/kerala-post-matric-scholarship-oec-obc-deadlines-extended-january-february-2027-egrantz-guide.html">Three Kerala scholarship deadlines moved into 2027, and the form goes on e-grantz</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>

@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2026-12-11 10:24 UTC",
-  "checked_at_ist": "11 Dec 2026, 03:54 PM IST",
-  "archive_entries": 775,
+  "checked_at_utc": "2026-12-12 04:20 UTC",
+  "checked_at_ist": "12 Dec 2026, 09:50 AM IST",
+  "archive_entries": 779,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "Kerala pays back up to ₹20,000 of civil service coaching fees, and ₹10,000 of hostel fees",
-      "url": "https://aicon-hub.github.io/posts/kerala-minority-welfare-civil-service-fee-reimbursement-2026-27-apply-by-14-december-guide.html"
+      "title": "Udyam registration is free and needs only Aadhaar and PAN, and people are still paying agents for it",
+      "url": "https://aicon-hub.github.io/posts/udyam-registration-free-msme-aadhaar-pan-gstin-new-limits-april-2025-guide.html"
     },
     {
-      "title": "ICAR National Talent Scholarship 2026-27: ₹3,000 a month for agriculture students, NSP window closes 31 December",
-      "url": "https://aicon-hub.github.io/posts/icar-national-talent-scholarship-2026-27-rs-3000-a-month-agriculture-students-nsp-window-closes-31-december-guide.html"
+      "title": "A PAN card is free if you have Aadhaar, and every other PAN job has a published fee",
+      "url": "https://aicon-hub.github.io/posts/pan-card-instant-e-pan-free-correction-reprint-fees-forms-2026-guide.html"
     },
     {
-      "title": "Matsya Samriddhi 2026-27: Kerala's fish farming subsidy, and the paper form it wants",
-      "url": "https://aicon-hub.github.io/posts/cmmsp-2026-27-kerala-fisheries-subsidy-pond-cage-aquaponics-apply-guide.html"
+      "title": "Three Kerala scholarship deadlines moved into 2027, and the form goes on e-grantz",
+      "url": "https://aicon-hub.github.io/posts/kerala-post-matric-scholarship-oec-obc-deadlines-extended-january-february-2027-egrantz-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-28",
-        "count": 11
-      },
       {
         "date": "2026-11-29",
         "count": 17
@@ -75,53 +71,52 @@
       },
       {
         "date": "2026-12-11",
-        "count": 21
+        "count": 43
+      },
+      {
+        "date": "2026-12-12",
+        "count": 8
       }
     ],
     "commits": [
       {
-        "sha": "1016e7fe72071b17f3afe2a67f0946df21f3ad93",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1016e7fe72071b17f3afe2a67f0946df21f3ad93",
-        "date_utc": "11 Dec 2026, 10:22 UTC",
-        "day": "2026-12-11",
-        "title": "Add Kerala e-grantz post-matric scholarship 2026-27 guide (three extended dates to February 2027)"
+        "sha": "c63a7945ccb14738b7fea7b238847a86f305eadb",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c63a7945ccb14738b7fea7b238847a86f305eadb",
+        "date_utc": "12 Dec 2026, 02:21 UTC",
+        "day": "2026-12-12",
+        "title": "Ezgif: fix one-developer leftover and privacy double negative"
       },
       {
-        "sha": "dc6f34c11a3a7c41c5124f0419cdea19a17183ba",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/dc6f34c11a3a7c41c5124f0419cdea19a17183ba",
-        "date_utc": "11 Dec 2026, 09:06 UTC",
-        "day": "2026-12-11",
+        "sha": "e96ed7cf815667e14a5b84dbbe17756257af29eb",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e96ed7cf815667e14a5b84dbbe17756257af29eb",
+        "date_utc": "12 Dec 2026, 02:16 UTC",
+        "day": "2026-12-12",
+        "title": "Learner licence card: show Updated 12 December 2026"
+      },
+      {
+        "sha": "c4bf0737371dfb6b07b1a5024ed881c9fa8bcf5f",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c4bf0737371dfb6b07b1a5024ed881c9fa8bcf5f",
+        "date_utc": "12 Dec 2026, 02:14 UTC",
+        "day": "2026-12-12",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "8bfdd579ff9c57429f6a42a3c88778538120f3be",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8bfdd579ff9c57429f6a42a3c88778538120f3be",
-        "date_utc": "11 Dec 2026, 09:06 UTC",
-        "day": "2026-12-11",
+        "sha": "f11c48c69f750767884d06bf2718e5fae7c92cae",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f11c48c69f750767884d06bf2718e5fae7c92cae",
+        "date_utc": "12 Dec 2026, 02:14 UTC",
+        "day": "2026-12-12",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "a1f57bf88a290c71ca5c241bbe5609c99a935341",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a1f57bf88a290c71ca5c241bbe5609c99a935341",
-        "date_utc": "11 Dec 2026, 09:06 UTC",
-        "day": "2026-12-11",
+        "sha": "5a48f7b0d42c7484e9d0801f542bcd76962e2fdd",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5a48f7b0d42c7484e9d0801f542bcd76962e2fdd",
+        "date_utc": "12 Dec 2026, 02:14 UTC",
+        "day": "2026-12-12",
         "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "007a1b7ad03f45fcccf0e234cbf6f644404153a2",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/007a1b7ad03f45fcccf0e234cbf6f644404153a2",
-        "date_utc": "11 Dec 2026, 08:59 UTC",
-        "day": "2026-12-11",
-        "title": "Add Kerala Minority Welfare civil service fee reimbursement 2026-27 guide (three dates to 17 December)"
       }
     ],
-    "commit_total": 204,
+    "commit_total": 223,
     "calendar": [
-      {
-        "date": "2026-09-12",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-13",
         "level": 0,
@@ -569,6 +564,11 @@
       },
       {
         "date": "2026-12-11",
+        "level": 1,
+        "count": 8
+      },
+      {
+        "date": "2026-12-12",
         "level": 0,
         "count": 0
       }
