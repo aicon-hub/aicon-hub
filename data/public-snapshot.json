@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2026-12-12 19:52 UTC",
-  "checked_at_ist": "13 Dec 2026, 01:22 AM IST",
-  "archive_entries": 781,
+  "checked_at_utc": "2026-12-13 08:44 UTC",
+  "checked_at_ist": "13 Dec 2026, 02:14 PM IST",
+  "archive_entries": 782,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
+      "title": "Unnathi overseas scholarship 2027-28: up to Rs 25 lakh for SC and ST students, apply by 15 January",
+      "url": "https://aicon-hub.github.io/posts/unnathi-overseas-scholarship-2027-28-25-lakh-sc-st-kerala-odepc-apply-by-15-january-guide.html"
+    },
+    {
+      "title": "NMMS 2026-27: applications open to 31 December, but school verification closed on 30 November",
+      "url": "https://aicon-hub.github.io/posts/nmms-2026-27-applications-open-to-31-december-school-verification-closed-30-november-kerala-3473-guide.html"
+    },
+    {
       "title": "ICAR PG scholarship 2026-27: Rs 12,640 a month for Master's students, apply on NSP by 31 December",
       "url": "https://aicon-hub.github.io/posts/icar-pg-scholarship-2026-27-rs-12640-month-masters-aieea-pg-nsp-31-december-guide.html"
-    },
-    {
-      "title": "A sale deed in Kerala costs 8% stamp duty and 2% registration fee",
-      "url": "https://aicon-hub.github.io/posts/kerala-property-sale-deed-stamp-duty-registration-fee-guide.html"
-    },
-    {
-      "title": "Udyam registration is free and needs only Aadhaar and PAN, and people are still paying agents for it",
-      "url": "https://aicon-hub.github.io/posts/udyam-registration-free-msme-aadhaar-pan-gstin-new-limits-april-2025-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-11-29",
-        "count": 17
-      },
       {
         "date": "2026-11-30",
         "count": 5
@@ -76,52 +72,51 @@
       {
         "date": "2026-12-12",
         "count": 20
+      },
+      {
+        "date": "2026-12-13",
+        "count": 30
       }
     ],
     "commits": [
       {
-        "sha": "cfff2ca12557f3845e7eba71edddd2ab2452c336",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cfff2ca12557f3845e7eba71edddd2ab2452c336",
-        "date_utc": "12 Dec 2026, 15:46 UTC",
-        "day": "2026-12-12",
-        "title": "ICAR PG guide: replace leftover NTS structured data with the PG Article block"
+        "sha": "e1009a9fa87c01d4a72c2dc4410a5d947af92237",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e1009a9fa87c01d4a72c2dc4410a5d947af92237",
+        "date_utc": "13 Dec 2026, 05:35 UTC",
+        "day": "2026-12-13",
+        "title": "funded-abroad: CSC China 2027/28 open (deadline 1 Feb 2027)"
       },
       {
-        "sha": "e2c314e7118ec8edc845f5ec9d6e9cbc851b53f1",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e2c314e7118ec8edc845f5ec9d6e9cbc851b53f1",
-        "date_utc": "12 Dec 2026, 15:43 UTC",
-        "day": "2026-12-12",
+        "sha": "9a75132d2b5336078cebf74a309d9dfdb50a24d9",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/9a75132d2b5336078cebf74a309d9dfdb50a24d9",
+        "date_utc": "13 Dec 2026, 05:01 UTC",
+        "day": "2026-12-13",
+        "title": "Build: audit authored descriptions for mid-sentence cuts at build time"
+      },
+      {
+        "sha": "f1563032b0cf77d64df943b25eaf80c624a51893",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f1563032b0cf77d64df943b25eaf80c624a51893",
+        "date_utc": "13 Dec 2026, 04:57 UTC",
+        "day": "2026-12-13",
+        "title": "MagTapp: point the privacy policy link at the live page"
+      },
+      {
+        "sha": "1c229c731e744831b88eb7588a6800c1390a9026",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1c229c731e744831b88eb7588a6800c1390a9026",
+        "date_utc": "13 Dec 2026, 04:19 UTC",
+        "day": "2026-12-13",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "61931e60cfc34b15e44d7d454e6b771612425101",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/61931e60cfc34b15e44d7d454e6b771612425101",
-        "date_utc": "12 Dec 2026, 15:43 UTC",
-        "day": "2026-12-12",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "91c3f10d1e06aa1b2a72bb4d7e7a0330f27c649b",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/91c3f10d1e06aa1b2a72bb4d7e7a0330f27c649b",
-        "date_utc": "12 Dec 2026, 15:43 UTC",
-        "day": "2026-12-12",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "0fbc4d7c83301eadad270da242b7db459eb5d747",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0fbc4d7c83301eadad270da242b7db459eb5d747",
-        "date_utc": "12 Dec 2026, 15:43 UTC",
-        "day": "2026-12-12",
+        "sha": "3cfad2036dff51365f5cce49b914cae65b523694",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3cfad2036dff51365f5cce49b914cae65b523694",
+        "date_utc": "13 Dec 2026, 04:19 UTC",
+        "day": "2026-12-13",
         "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 235,
+    "commit_total": 248,
     "calendar": [
-      {
-        "date": "2026-09-13",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-14",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-12-12",
         "level": 1,
         "count": 18
+      },
+      {
+        "date": "2026-12-13",
+        "level": 1,
+        "count": 11
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",

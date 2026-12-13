@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 781 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 782 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/icar-pg-scholarship-2026-27-rs-12640-month-masters-aieea-pg-nsp-31-december-guide.html">ICAR PG scholarship 2026-27: Rs 12,640 a month for Master&#x27;s students, apply on NSP by 31 December</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-property-sale-deed-stamp-duty-registration-fee-guide.html">A sale deed in Kerala costs 8% stamp duty and 2% registration fee</a><br>
-<a href="https://aicon-hub.github.io/posts/udyam-registration-free-msme-aadhaar-pan-gstin-new-limits-april-2025-guide.html">Udyam registration is free and needs only Aadhaar and PAN, and people are still paying agents for it</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/unnathi-overseas-scholarship-2027-28-25-lakh-sc-st-kerala-odepc-apply-by-15-january-guide.html">Unnathi overseas scholarship 2027-28: up to Rs 25 lakh for SC and ST students, apply by 15 January</a><br>
+<a href="https://aicon-hub.github.io/posts/nmms-2026-27-applications-open-to-31-december-school-verification-closed-30-november-kerala-3473-guide.html">NMMS 2026-27: applications open to 31 December, but school verification closed on 30 November</a><br>
+<a href="https://aicon-hub.github.io/posts/icar-pg-scholarship-2026-27-rs-12640-month-masters-aieea-pg-nsp-31-december-guide.html">ICAR PG scholarship 2026-27: Rs 12,640 a month for Master&#x27;s students, apply on NSP by 31 December</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
