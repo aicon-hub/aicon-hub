@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2026-12-14 15:50 UTC",
-  "checked_at_ist": "14 Dec 2026, 09:20 PM IST",
-  "archive_entries": 784,
+  "checked_at_utc": "2026-12-15 12:49 UTC",
+  "checked_at_ist": "15 Dec 2026, 06:19 PM IST",
+  "archive_entries": 787,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "JEE Main 2027: Session 2 registration opens 5 January, and Session 1 exams run 20 to 28 January",
-      "url": "https://aicon-hub.github.io/posts/jee-main-2027-session-2-registration-5-january-session-1-exam-dates-fees-nta-guide.html"
+      "title": "Kerala Labour Welfare Fund education grants for 2026-27, last date 31 December",
+      "url": "https://aicon-hub.github.io/posts/kerala-labour-welfare-fund-education-grants-2026-27-31-december-apply-online-guide.html"
     },
     {
-      "title": "Unnathi overseas scholarship 2027-28: up to Rs 25 lakh for SC and ST students, apply by 15 January",
-      "url": "https://aicon-hub.github.io/posts/unnathi-overseas-scholarship-2027-28-25-lakh-sc-st-kerala-odepc-apply-by-15-january-guide.html"
+      "title": "Kerala DWMS lists 85 job roles and 11 internships, open to 10th pass to postgraduates",
+      "url": "https://aicon-hub.github.io/posts/dwms-kerala-knowledge-economy-mission-jobs-internships-listing-31-december-2026-guide.html"
     },
     {
-      "title": "NMMS 2026-27: applications open to 31 December, but school verification closed on 30 November",
-      "url": "https://aicon-hub.github.io/posts/nmms-2026-27-applications-open-to-31-december-school-verification-closed-30-november-kerala-3473-guide.html"
+      "title": "KSUM Idea Grant: up to ₹3 lakh for an early-stage idea, and what the scheme asks for",
+      "url": "https://aicon-hub.github.io/posts/ksum-idea-grant-kerala-startup-mission-3-lakh-early-stage-funding-how-to-apply-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-12-01",
-        "count": 45
-      },
       {
         "date": "2026-12-02",
         "count": 33
@@ -75,53 +71,52 @@
       },
       {
         "date": "2026-12-14",
-        "count": 2
+        "count": 17
+      },
+      {
+        "date": "2026-12-15",
+        "count": 34
       }
     ],
     "commits": [
       {
-        "sha": "e2deb4aa96a6759949ce7f9227244b6a7da15f89",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e2deb4aa96a6759949ce7f9227244b6a7da15f89",
-        "date_utc": "14 Dec 2026, 02:35 UTC",
-        "day": "2026-12-14",
-        "title": "Posts index: take the Ente Photos card off the listing per the 7 November decision"
+        "sha": "2eab0ccfc9fea3d360c67487c683228bafe63fee",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2eab0ccfc9fea3d360c67487c683228bafe63fee",
+        "date_utc": "15 Dec 2026, 11:56 UTC",
+        "day": "2026-12-15",
+        "title": "Mark the ICTS S. N. Bhatt 2027 guide closed for applicants after the 15 December deadline, keep the 31 December referee deadline"
       },
       {
-        "sha": "12253f7e26f85f441f7a0cac72ef85abb470e6d2",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/12253f7e26f85f441f7a0cac72ef85abb470e6d2",
-        "date_utc": "14 Dec 2026, 02:31 UTC",
-        "day": "2026-12-14",
-        "title": "Posts index: take the eleven finance cards off the listing per the 7 November riba decision"
+        "sha": "381aee36a00395d54376e0488ba1839ad3be92de",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/381aee36a00395d54376e0488ba1839ad3be92de",
+        "date_utc": "15 Dec 2026, 10:32 UTC",
+        "day": "2026-12-15",
+        "title": "Redo the guide card Updated dates cleanly, repairing one card label mangled by the previous pass"
       },
       {
-        "sha": "dd1ff8999dabeaa0b52e0c706222643b263d3a8d",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/dd1ff8999dabeaa0b52e0c706222643b263d3a8d",
-        "date_utc": "13 Dec 2026, 23:41 UTC",
-        "day": "2026-12-13",
-        "title": "Posts index: add cards for the last five uncarded guides and set filter categories on all thirteen"
+        "sha": "56c3680d9c6864c851e00a3601ae2a1988c2d0f3",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/56c3680d9c6864c851e00a3601ae2a1988c2d0f3",
+        "date_utc": "15 Dec 2026, 10:26 UTC",
+        "day": "2026-12-15",
+        "title": "Show the article's Updated date on guide cards whose post was revised after publication (80 cards, including Unnathi)"
       },
       {
-        "sha": "6ca165644a2cb481a4c8a38a5aa3d36224299b42",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/6ca165644a2cb481a4c8a38a5aa3d36224299b42",
-        "date_utc": "13 Dec 2026, 23:35 UTC",
-        "day": "2026-12-13",
-        "title": "Posts index: add cards for eight live guides that had none"
+        "sha": "51916be85bcd6939fae041381710c252c46224e5",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/51916be85bcd6939fae041381710c252c46224e5",
+        "date_utc": "15 Dec 2026, 10:19 UTC",
+        "day": "2026-12-15",
+        "title": "Show Updated 15 December 2026 on the e-grantz guide card, matching the other in-place refreshes"
       },
       {
-        "sha": "c8b3b334e8ef37d6f00118ed95d9b2ab12c6ab31",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c8b3b334e8ef37d6f00118ed95d9b2ab12c6ab31",
-        "date_utc": "13 Dec 2026, 11:06 UTC",
-        "day": "2026-12-13",
-        "title": "Record Telegram publishing state"
+        "sha": "533d797eba8d0a6773a632b257b06eaa7d04b9ce",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/533d797eba8d0a6773a632b257b06eaa7d04b9ce",
+        "date_utc": "15 Dec 2026, 10:12 UTC",
+        "day": "2026-12-15",
+        "title": "Update e-grantz scholarship guide: within-state OEC, OBC(H) and SEBC rates from the department's scheme pages, two-month rule, Akshaya free route, two new sources, figures recaptured 15 December, vertical poster, dateModified 15 December"
       }
     ],
-    "commit_total": 251,
+    "commit_total": 255,
     "calendar": [
-      {
-        "date": "2026-09-15",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-16",
         "level": 0,
@@ -570,7 +565,12 @@
       {
         "date": "2026-12-14",
         "level": 1,
-        "count": 7
+        "count": 8
+      },
+      {
+        "date": "2026-12-15",
+        "level": 1,
+        "count": 19
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",

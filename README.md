@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 784 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 787 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/jee-main-2027-session-2-registration-5-january-session-1-exam-dates-fees-nta-guide.html">JEE Main 2027: Session 2 registration opens 5 January, and Session 1 exams run 20 to 28 January</a><br>
-<a href="https://aicon-hub.github.io/posts/unnathi-overseas-scholarship-2027-28-25-lakh-sc-st-kerala-odepc-apply-by-15-january-guide.html">Unnathi overseas scholarship 2027-28: up to Rs 25 lakh for SC and ST students, apply by 15 January</a><br>
-<a href="https://aicon-hub.github.io/posts/nmms-2026-27-applications-open-to-31-december-school-verification-closed-30-november-kerala-3473-guide.html">NMMS 2026-27: applications open to 31 December, but school verification closed on 30 November</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/kerala-labour-welfare-fund-education-grants-2026-27-31-december-apply-online-guide.html">Kerala Labour Welfare Fund education grants for 2026-27, last date 31 December</a><br>
+<a href="https://aicon-hub.github.io/posts/dwms-kerala-knowledge-economy-mission-jobs-internships-listing-31-december-2026-guide.html">Kerala DWMS lists 85 job roles and 11 internships, open to 10th pass to postgraduates</a><br>
+<a href="https://aicon-hub.github.io/posts/ksum-idea-grant-kerala-startup-mission-3-lakh-early-stage-funding-how-to-apply-guide.html">KSUM Idea Grant: up to ₹3 lakh for an early-stage idea, and what the scheme asks for</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
