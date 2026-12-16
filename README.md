@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 787 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 782 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/kerala-labour-welfare-fund-education-grants-2026-27-31-december-apply-online-guide.html">Kerala Labour Welfare Fund education grants for 2026-27, last date 31 December</a><br>
-<a href="https://aicon-hub.github.io/posts/dwms-kerala-knowledge-economy-mission-jobs-internships-listing-31-december-2026-guide.html">Kerala DWMS lists 85 job roles and 11 internships, open to 10th pass to postgraduates</a><br>
-<a href="https://aicon-hub.github.io/posts/ksum-idea-grant-kerala-startup-mission-3-lakh-early-stage-funding-how-to-apply-guide.html">KSUM Idea Grant: up to ₹3 lakh for an early-stage idea, and what the scheme asks for</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/nasha-mukt-yuva-viksit-bharat-reel-competition-2026-100-winners-5000-each-20-december-guide.html">Nasha Mukt Yuva reel competition 2026: 100 winners get ₹5,000 each, entries close 20 December</a><br>
+<a href="https://aicon-hub.github.io/posts/kerala-labour-welfare-fund-education-grants-2026-27-31-december-apply-online-guide.html">Kerala Labour Welfare Fund education grants for 2026-27, last date 31 December</a><br>
+<a href="https://aicon-hub.github.io/posts/dwms-kerala-knowledge-economy-mission-jobs-internships-listing-31-december-2026-guide.html">Kerala DWMS lists 85 job roles and 11 internships, open to 10th pass to postgraduates</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
