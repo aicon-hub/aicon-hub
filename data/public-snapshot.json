@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-17 06:13 UTC",
-  "checked_at_ist": "17 Dec 2026, 11:43 AM IST",
-  "archive_entries": 783,
+  "checked_at_utc": "2026-12-17 13:29 UTC",
+  "checked_at_ist": "17 Dec 2026, 06:59 PM IST",
+  "archive_entries": 785,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
+      "title": "One Million Prompters: a free AI course with a certificate",
+      "url": "https://aicon-hub.github.io/posts/one-million-prompters-free-ai-course-certificate-dubai.html"
+    },
+    {
+      "title": "Carbon, Neon, Titanium: Google’s periodic table continues",
+      "url": "https://aicon-hub.github.io/posts/google-gemini-titanium-periodic-table-cyber-defence.html"
+    },
+    {
       "title": "STPI logo design contest 2026: ₹25,000 for one bilingual Hindi and English logo, entries close 14 January",
       "url": "https://aicon-hub.github.io/posts/stpi-logo-design-contest-2026-25000-bilingual-hindi-english-logo-14-january-guide.html"
-    },
-    {
-      "title": "Nasha Mukt Yuva reel competition 2026: 100 winners get ₹5,000 each, entries close 20 December",
-      "url": "https://aicon-hub.github.io/posts/nasha-mukt-yuva-viksit-bharat-reel-competition-2026-100-winners-5000-each-20-december-guide.html"
-    },
-    {
-      "title": "Kerala Labour Welfare Fund education grants for 2026-27, last date 31 December",
-      "url": "https://aicon-hub.github.io/posts/kerala-labour-welfare-fund-education-grants-2026-27-31-december-apply-online-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-17",
-        "count": 0
+        "count": 13
       }
     ],
     "commits": [
       {
-        "sha": "7e895c099beeece437baeeada315c93b3dd2b49d",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7e895c099beeece437baeeada315c93b3dd2b49d",
-        "date_utc": "16 Dec 2026, 13:11 UTC",
-        "day": "2026-12-16",
-        "title": "APJ Kalam scholarship: 31 December extension by order MWD/373/2026-S, scoped recheck 16 December, card and sitemap dates"
+        "sha": "7786880f6f343c1c0eb6ad55312ed7203d1678b1",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7786880f6f343c1c0eb6ad55312ed7203d1678b1",
+        "date_utc": "17 Dec 2026, 12:21 UTC",
+        "day": "2026-12-17",
+        "title": "One Million Prompters: five page captures from the course page, module list, first module, certificate FAQ and terms, plus the platform's real module durations"
       },
       {
-        "sha": "4661d3411c89f7c86ded5fbc33fe3ed1889a4099",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4661d3411c89f7c86ded5fbc33fe3ed1889a4099",
-        "date_utc": "16 Dec 2026, 07:52 UTC",
-        "day": "2026-12-16",
+        "sha": "e979b38982d9674a99435d8f04f6a5b41d7a26d7",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e979b38982d9674a99435d8f04f6a5b41d7a26d7",
+        "date_utc": "17 Dec 2026, 11:31 UTC",
+        "day": "2026-12-17",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "415a594934db1e807bed37e4c294951a0f51ec8c",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/415a594934db1e807bed37e4c294951a0f51ec8c",
-        "date_utc": "16 Dec 2026, 07:52 UTC",
-        "day": "2026-12-16",
+        "sha": "9622f3807c71b26958ed564f9fb40fbcd5be9ba4",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/9622f3807c71b26958ed564f9fb40fbcd5be9ba4",
+        "date_utc": "17 Dec 2026, 11:31 UTC",
+        "day": "2026-12-17",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "35359b5dde4f00bfd090793c619f52c5fdfe13bc",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/35359b5dde4f00bfd090793c619f52c5fdfe13bc",
-        "date_utc": "16 Dec 2026, 07:52 UTC",
-        "day": "2026-12-16",
+        "sha": "f92156acba0038995077a3d8a4bd4ebad8913755",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f92156acba0038995077a3d8a4bd4ebad8913755",
+        "date_utc": "17 Dec 2026, 11:31 UTC",
+        "day": "2026-12-17",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "f1c9339b6427a49a092a2d0459ad7a59a289b969",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f1c9339b6427a49a092a2d0459ad7a59a289b969",
-        "date_utc": "16 Dec 2026, 07:47 UTC",
-        "day": "2026-12-16",
-        "title": "Publish STPI logo design contest 2026 guide: Rs 25,000 for one bilingual Hindi and English logo, entries close 14 January 2027"
+        "sha": "e7a0b9bfe6a57ac57196bcc6d0d0ef19f8a1dcbc",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e7a0b9bfe6a57ac57196bcc6d0d0ef19f8a1dcbc",
+        "date_utc": "17 Dec 2026, 11:26 UTC",
+        "day": "2026-12-17",
+        "title": "Add the Gemini Titanium poster for the Telegram post"
       }
     ],
-    "commit_total": 239,
+    "commit_total": 252,
     "calendar": [
       {
         "date": "2026-09-18",
@@ -569,8 +569,8 @@
       },
       {
         "date": "2026-12-17",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 3
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",

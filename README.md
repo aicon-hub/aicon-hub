@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 783 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 785 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/stpi-logo-design-contest-2026-25000-bilingual-hindi-english-logo-14-january-guide.html">STPI logo design contest 2026: ₹25,000 for one bilingual Hindi and English logo, entries close 14 January</a><br>
-<a href="https://aicon-hub.github.io/posts/nasha-mukt-yuva-viksit-bharat-reel-competition-2026-100-winners-5000-each-20-december-guide.html">Nasha Mukt Yuva reel competition 2026: 100 winners get ₹5,000 each, entries close 20 December</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-labour-welfare-fund-education-grants-2026-27-31-december-apply-online-guide.html">Kerala Labour Welfare Fund education grants for 2026-27, last date 31 December</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/one-million-prompters-free-ai-course-certificate-dubai.html">One Million Prompters: a free AI course with a certificate</a><br>
+<a href="https://aicon-hub.github.io/posts/google-gemini-titanium-periodic-table-cyber-defence.html">Carbon, Neon, Titanium: Google’s periodic table continues</a><br>
+<a href="https://aicon-hub.github.io/posts/stpi-logo-design-contest-2026-25000-bilingual-hindi-english-logo-14-january-guide.html">STPI logo design contest 2026: ₹25,000 for one bilingual Hindi and English logo, entries close 14 January</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
