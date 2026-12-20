@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-20 18:37 UTC",
-  "checked_at_ist": "21 Dec 2026, 12:07 AM IST",
-  "archive_entries": 778,
+  "checked_at_utc": "2026-12-20 22:34 UTC",
+  "checked_at_ist": "21 Dec 2026, 04:04 AM IST",
+  "archive_entries": 775,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
@@ -75,10 +75,17 @@
       },
       {
         "date": "2026-12-20",
-        "count": 3
+        "count": 4
       }
     ],
     "commits": [
+      {
+        "sha": "096055fbd8a7473a8967591986a53aa80cf1e6cd",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/096055fbd8a7473a8967591986a53aa80cf1e6cd",
+        "date_utc": "20 Dec 2026, 19:08 UTC",
+        "day": "2026-12-20",
+        "title": "Expiry removals: Nasha Mukt Yuva reel competition (MY Bharat shows it ended 19 December 11:59 PM) and both duplicate KSCSTE Research Fellowship entrance exam guides (last date 20.12.2026, no extension). Archived under archive/expired-posts, cards and sitemap entries removed. The Nasha Mukt archive copy carries the correction that the official end was 19 December, not the 20 December in the article"
+      },
       {
         "sha": "2ce1daeba2d27222836e055ffd4e3d7ca3698869",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2ce1daeba2d27222836e055ffd4e3d7ca3698869",
@@ -106,16 +113,9 @@
         "date_utc": "19 Dec 2026, 02:09 UTC",
         "day": "2026-12-19",
         "title": "FreeCAD guide: current stable is 26.3, released 3 December 2026, with a 19 December note on the new release cadence and unchanged platform minimums"
-      },
-      {
-        "sha": "e2a4ebbe62ac034b62a8cdef814250d2b446dca8",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e2a4ebbe62ac034b62a8cdef814250d2b446dca8",
-        "date_utc": "18 Dec 2026, 19:06 UTC",
-        "day": "2026-12-18",
-        "title": "Restore the Urdu Scholarship guide with the 14 January 2027 extension from the department's announcement strip, and remove the Kerala minority PG scholarship guide, closed 14 December"
       }
     ],
-    "commit_total": 251,
+    "commit_total": 252,
     "calendar": [
       {
         "date": "2026-09-21",
