@@ -1,11 +1,15 @@
 {
-  "checked_at_utc": "2026-12-22 22:11 UTC",
-  "checked_at_ist": "23 Dec 2026, 03:41 AM IST",
-  "archive_entries": 775,
+  "checked_at_utc": "2026-12-23 10:28 UTC",
+  "checked_at_ist": "23 Dec 2026, 03:58 PM IST",
+  "archive_entries": 776,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
+    {
+      "title": "AiCoN is 2 today",
+      "url": "https://aicon-hub.github.io/posts/aicon-two-years-anniversary-2024-to-2026-recap-guide.html"
+    },
     {
       "title": "Ibrahim Sulaiman Sait Urdu Scholarship 2026-27: Rs 1,000 for A+ in Urdu, last date extended to 14 January",
       "url": "https://aicon-hub.github.io/posts/ibrahim-sulaiman-sait-urdu-scholarship-2026-27-rs-1000-apply-by-10-december-guide.html"
@@ -13,18 +17,10 @@
     {
       "title": "One Million Prompters: a free AI course with a certificate",
       "url": "https://aicon-hub.github.io/posts/one-million-prompters-free-ai-course-certificate-dubai.html"
-    },
-    {
-      "title": "Carbon, Neon, Titanium: Google’s periodic table continues",
-      "url": "https://aicon-hub.github.io/posts/google-gemini-titanium-periodic-table-cyber-defence.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-12-09",
-        "count": 2
-      },
       {
         "date": "2026-12-10",
         "count": 38
@@ -76,52 +72,51 @@
       {
         "date": "2026-12-22",
         "count": 1
+      },
+      {
+        "date": "2026-12-23",
+        "count": 13
       }
     ],
     "commits": [
       {
-        "sha": "898658c5cbebf6827837d0321ccb8585a1463c48",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/898658c5cbebf6827837d0321ccb8585a1463c48",
-        "date_utc": "22 Dec 2026, 05:35 UTC",
-        "day": "2026-12-22",
-        "title": "funded-abroad: GKS site back up, outage note removed, re-verified"
+        "sha": "332269d5f51bb4d853e4b01ccf99f7e05c5cbfc6",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/332269d5f51bb4d853e4b01ccf99f7e05c5cbfc6",
+        "date_utc": "23 Dec 2026, 05:16 UTC",
+        "day": "2026-12-23",
+        "title": "Koya renewal: the extension touched only the students' online window. The 19 November notice's 23, 25 and 28 December institution stages are unchanged and nothing supersedes them, so the 28 December institution-forward date goes back on the card and the article deadline script as a live deadline, and the 23 December note says plainly that the department has published no new institution dates"
       },
       {
-        "sha": "096055fbd8a7473a8967591986a53aa80cf1e6cd",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/096055fbd8a7473a8967591986a53aa80cf1e6cd",
-        "date_utc": "20 Dec 2026, 19:08 UTC",
-        "day": "2026-12-20",
-        "title": "Expiry removals: Nasha Mukt Yuva reel competition (MY Bharat shows it ended 19 December 11:59 PM) and both duplicate KSCSTE Research Fellowship entrance exam guides (last date 20.12.2026, no extension). Archived under archive/expired-posts, cards and sitemap entries removed. The Nasha Mukt archive copy carries the correction that the official end was 19 December, not the 20 December in the article"
+        "sha": "e0fc4b5b367f582f585afbe095059a5945c45c28",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e0fc4b5b367f582f585afbe095059a5945c45c28",
+        "date_utc": "23 Dec 2026, 05:04 UTC",
+        "day": "2026-12-23",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "2ce1daeba2d27222836e055ffd4e3d7ca3698869",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2ce1daeba2d27222836e055ffd4e3d7ca3698869",
-        "date_utc": "20 Dec 2026, 05:33 UTC",
-        "day": "2026-12-20",
-        "title": "funded-abroad: GKS official site unreachable 19-20 Dec 2026 (note only)"
+        "sha": "d549987d93400a274c9a97b0b58f563b6e380907",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/d549987d93400a274c9a97b0b58f563b6e380907",
+        "date_utc": "23 Dec 2026, 05:04 UTC",
+        "day": "2026-12-23",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "1fe2242ae1aeada1be21eedd828625596abdb12c",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1fe2242ae1aeada1be21eedd828625596abdb12c",
-        "date_utc": "20 Dec 2026, 03:44 UTC",
-        "day": "2026-12-20",
-        "title": "Koya renewal card: expiry moved to 28 December for the institutional steps, a 20 December note keeping the student deadline at 20 December and flagging the Fresh call that opened on 15 December, card date and sitemap lastmod follow"
+        "sha": "81d13f4348ac29b6cb266fc685b04eb28a446af5",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/81d13f4348ac29b6cb266fc685b04eb28a446af5",
+        "date_utc": "23 Dec 2026, 05:04 UTC",
+        "day": "2026-12-23",
+        "title": "Record Telegram publishing state"
       },
       {
-        "sha": "4f791ac2f768f63455ff92f3ed2a06bac9756f2f",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4f791ac2f768f63455ff92f3ed2a06bac9756f2f",
-        "date_utc": "20 Dec 2026, 02:45 UTC",
-        "day": "2026-12-20",
-        "title": "PM martyrs' wards guide: move to a clean slug without the stale 31 October deadline, leaving a redirect at the old URL that the Telegram post uses; card and sitemap follow the new URL and the card gets search keywords"
+        "sha": "06041cfdeb98bad29be4e3f88cbaf5cae89ea157",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/06041cfdeb98bad29be4e3f88cbaf5cae89ea157",
+        "date_utc": "23 Dec 2026, 05:04 UTC",
+        "day": "2026-12-23",
+        "title": "Anniversary recap: say posts rather than guides for the 790 figure, which is the count of post pages in the sitemap and reads differently from the library page's own card count, and match the structured-data author to the byline the build renders"
       }
     ],
-    "commit_total": 244,
+    "commit_total": 255,
     "calendar": [
-      {
-        "date": "2026-09-23",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-24",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-12-22",
         "level": 1,
         "count": 1
+      },
+      {
+        "date": "2026-12-23",
+        "level": 1,
+        "count": 2
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
