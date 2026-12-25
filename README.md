@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 777 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 778 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition-2027-classes-6-to-8-15-january-guide.html">SCIENCE NEXT poster competition 2027: Classes VI to VIII, entries close 15 January</a><br>
-<a href="https://aicon-hub.github.io/posts/ch-muhammedkoya-scholarship-fresh-2026-27-kerala-girl-students-5-january-guide.html">C. H. Muhammedkoya Scholarship 2026-27 fresh applications: ₹5,000 to ₹7,000 a year</a><br>
-<a href="https://aicon-hub.github.io/posts/tata-building-india-digital-mini-essays-pledge-win-ipad-guide.html">Tata Building India Digital Mini Essays: pledge for India, win an iPad every month</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/stpi-logo-design-contest-2026-rs-25000-bilingual-hindi-english-logo-indian-citizens-14-january-2027-guide.html">STPI logo design contest 2026: ₹25,000 for a bilingual Hindi and English logo, entries close 14 January 2027</a><br>
+<a href="https://aicon-hub.github.io/posts/isro-start-2027-free-three-week-space-course-moon-theme-institutes-register-by-15-january-guide.html">ISRO START 2027: free three-week space course on the Moon, institutes register by 15 January</a><br>
+<a href="https://aicon-hub.github.io/posts/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition-2027-classes-6-to-8-15-january-guide.html">SCIENCE NEXT poster competition 2027: Classes VI to VIII, entries close 15 January</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>

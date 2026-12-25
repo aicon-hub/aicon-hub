@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-25 06:29 UTC",
-  "checked_at_ist": "25 Dec 2026, 11:59 AM IST",
-  "archive_entries": 777,
+  "checked_at_utc": "2026-12-25 14:54 UTC",
+  "checked_at_ist": "25 Dec 2026, 08:24 PM IST",
+  "archive_entries": 778,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
+      "title": "STPI logo design contest 2026: ₹25,000 for a bilingual Hindi and English logo, entries close 14 January 2027",
+      "url": "https://aicon-hub.github.io/posts/stpi-logo-design-contest-2026-rs-25000-bilingual-hindi-english-logo-indian-citizens-14-january-2027-guide.html"
+    },
+    {
+      "title": "ISRO START 2027: free three-week space course on the Moon, institutes register by 15 January",
+      "url": "https://aicon-hub.github.io/posts/isro-start-2027-free-three-week-space-course-moon-theme-institutes-register-by-15-january-guide.html"
+    },
+    {
       "title": "SCIENCE NEXT poster competition 2027: Classes VI to VIII, entries close 15 January",
       "url": "https://aicon-hub.github.io/posts/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition-2027-classes-6-to-8-15-january-guide.html"
-    },
-    {
-      "title": "C. H. Muhammedkoya Scholarship 2026-27 fresh applications: ₹5,000 to ₹7,000 a year",
-      "url": "https://aicon-hub.github.io/posts/ch-muhammedkoya-scholarship-fresh-2026-27-kerala-girl-students-5-january-guide.html"
-    },
-    {
-      "title": "Tata Building India Digital Mini Essays: pledge for India, win an iPad every month",
-      "url": "https://aicon-hub.github.io/posts/tata-building-india-digital-mini-essays-pledge-win-ipad-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-25",
-        "count": 34
+        "count": 58
       }
     ],
     "commits": [
       {
-        "sha": "71c1ea4fc8c2e4e5d3a458b6e54784ffa6807095",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/71c1ea4fc8c2e4e5d3a458b6e54784ffa6807095",
-        "date_utc": "25 Dec 2026, 05:59 UTC",
+        "sha": "3b4c10679385de6bdcdeaad6cc758e85fd6051b6",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3b4c10679385de6bdcdeaad6cc758e85fd6051b6",
+        "date_utc": "25 Dec 2026, 13:42 UTC",
         "day": "2026-12-25",
-        "title": "Anniversary post: three more figures (releases, archive, about) and the guide count dated to 23 December 2026"
+        "title": "Add watchdog that revives the reader chain after a cancelled or failed run"
       },
       {
-        "sha": "de83f602f56797173b03cdde4a6f3be9d7f6d0e6",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/de83f602f56797173b03cdde4a6f3be9d7f6d0e6",
-        "date_utc": "25 Dec 2026, 04:21 UTC",
+        "sha": "cd6222c6b3eab8e4e0f1d3ad1415870416360d9b",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cd6222c6b3eab8e4e0f1d3ad1415870416360d9b",
+        "date_utc": "25 Dec 2026, 13:28 UTC",
         "day": "2026-12-25",
-        "title": "SCIENCE NEXT card: tag as POSTER CONTEST so it joins the home Events strip"
+        "title": "Duplicate guard: title-only line in the build; remove the five unreferenced STPI figure files left by the moved post"
       },
       {
-        "sha": "b8a53d2d791178b03669565560ce886e85d7f8bf",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b8a53d2d791178b03669565560ce886e85d7f8bf",
-        "date_utc": "25 Dec 2026, 04:15 UTC",
+        "sha": "11fb2ba5a9aced4435ebcaa7a8c992a1c8cd5dc0",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/11fb2ba5a9aced4435ebcaa7a8c992a1c8cd5dc0",
+        "date_utc": "25 Dec 2026, 13:26 UTC",
         "day": "2026-12-25",
-        "title": "Publish SCIENCE NEXT poster competition 2027 guide with five official figures, Events card, 15 January deadline"
+        "title": "Add a duplicate guard (check_duplicate.py plus a build report) and remove the two unused STPI posters"
       },
       {
-        "sha": "61013afb30613171920dd43512754179ecfcf3aa",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/61013afb30613171920dd43512754179ecfcf3aa",
-        "date_utc": "25 Dec 2026, 04:12 UTC",
+        "sha": "2500d45fc8eae75b4ab593abb5b027b60e1b651e",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2500d45fc8eae75b4ab593abb5b027b60e1b651e",
+        "date_utc": "25 Dec 2026, 13:18 UTC",
         "day": "2026-12-25",
-        "title": "Add assets/science-next-2027/status-1080x1920.png"
+        "title": "Publish STPI logo design contest guide at the new slug with four official figures; move the 16 December post to a redirect stub and swap the card"
       },
       {
-        "sha": "6f8db8a6d77c05c7dc3c399564b4f236d20629d6",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/6f8db8a6d77c05c7dc3c399564b4f236d20629d6",
-        "date_utc": "25 Dec 2026, 04:12 UTC",
+        "sha": "0c488e6f7248841c7126fba06652dbb082983a7e",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0c488e6f7248841c7126fba06652dbb082983a7e",
+        "date_utc": "25 Dec 2026, 13:17 UTC",
         "day": "2026-12-25",
-        "title": "Add assets/science-next-2027/teaser-1080.png"
+        "title": "Add STPI poster st"
       }
     ],
-    "commit_total": 208,
+    "commit_total": 232,
     "calendar": [
       {
         "date": "2026-09-26",
@@ -570,7 +570,7 @@
       {
         "date": "2026-12-25",
         "level": 1,
-        "count": 27
+        "count": 32
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
