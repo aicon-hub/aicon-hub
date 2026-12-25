@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-25 14:54 UTC",
-  "checked_at_ist": "25 Dec 2026, 08:24 PM IST",
-  "archive_entries": 778,
+  "checked_at_utc": "2026-12-25 20:40 UTC",
+  "checked_at_ist": "26 Dec 2026, 02:10 AM IST",
+  "archive_entries": 777,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
@@ -75,10 +75,24 @@
       },
       {
         "date": "2026-12-25",
-        "count": 58
+        "count": 60
       }
     ],
     "commits": [
+      {
+        "sha": "cbbe0e4de6ffc10644a89e40dea3ee1a3c0970fe",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cbbe0e4de6ffc10644a89e40dea3ee1a3c0970fe",
+        "date_utc": "25 Dec 2026, 19:23 UTC",
+        "day": "2026-12-25",
+        "title": "Remove the KLILF 2027 quiz guide (registration closed 25 December, no extension): archived, card and sitemap entry removed"
+      },
+      {
+        "sha": "a4248f7ec5900e6255e160564d4ca461464d8995",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a4248f7ec5900e6255e160564d4ca461464d8995",
+        "date_utc": "25 Dec 2026, 16:24 UTC",
+        "day": "2026-12-25",
+        "title": "Viksit Bharat essay guide: rupee symbols, MY Bharat entry section, painting cross-link, sources recheck; dateModified 25 Dec"
+      },
       {
         "sha": "3b4c10679385de6bdcdeaad6cc758e85fd6051b6",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3b4c10679385de6bdcdeaad6cc758e85fd6051b6",
@@ -99,23 +113,9 @@
         "date_utc": "25 Dec 2026, 13:26 UTC",
         "day": "2026-12-25",
         "title": "Add a duplicate guard (check_duplicate.py plus a build report) and remove the two unused STPI posters"
-      },
-      {
-        "sha": "2500d45fc8eae75b4ab593abb5b027b60e1b651e",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2500d45fc8eae75b4ab593abb5b027b60e1b651e",
-        "date_utc": "25 Dec 2026, 13:18 UTC",
-        "day": "2026-12-25",
-        "title": "Publish STPI logo design contest guide at the new slug with four official figures; move the 16 December post to a redirect stub and swap the card"
-      },
-      {
-        "sha": "0c488e6f7248841c7126fba06652dbb082983a7e",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0c488e6f7248841c7126fba06652dbb082983a7e",
-        "date_utc": "25 Dec 2026, 13:17 UTC",
-        "day": "2026-12-25",
-        "title": "Add STPI poster st"
       }
     ],
-    "commit_total": 232,
+    "commit_total": 234,
     "calendar": [
       {
         "date": "2026-09-26",
