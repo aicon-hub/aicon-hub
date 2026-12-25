@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2026-12-24 23:36 UTC",
-  "checked_at_ist": "25 Dec 2026, 05:06 AM IST",
-  "archive_entries": 776,
+  "checked_at_utc": "2026-12-25 06:29 UTC",
+  "checked_at_ist": "25 Dec 2026, 11:59 AM IST",
+  "archive_entries": 777,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "AiCoN is 2 today",
-      "url": "https://aicon-hub.github.io/posts/aicon-two-years-anniversary-2024-to-2026-recap-guide.html"
+      "title": "SCIENCE NEXT poster competition 2027: Classes VI to VIII, entries close 15 January",
+      "url": "https://aicon-hub.github.io/posts/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition-2027-classes-6-to-8-15-january-guide.html"
     },
     {
-      "title": "Ibrahim Sulaiman Sait Urdu Scholarship 2026-27: Rs 1,000 for A+ in Urdu, last date extended to 14 January",
-      "url": "https://aicon-hub.github.io/posts/ibrahim-sulaiman-sait-urdu-scholarship-2026-27-rs-1000-apply-by-10-december-guide.html"
+      "title": "C. H. Muhammedkoya Scholarship 2026-27 fresh applications: ₹5,000 to ₹7,000 a year",
+      "url": "https://aicon-hub.github.io/posts/ch-muhammedkoya-scholarship-fresh-2026-27-kerala-girl-students-5-january-guide.html"
     },
     {
-      "title": "One Million Prompters: a free AI course with a certificate",
-      "url": "https://aicon-hub.github.io/posts/one-million-prompters-free-ai-course-certificate-dubai.html"
+      "title": "Tata Building India Digital Mini Essays: pledge for India, win an iPad every month",
+      "url": "https://aicon-hub.github.io/posts/tata-building-india-digital-mini-essays-pledge-win-ipad-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-12-11",
-        "count": 43
-      },
       {
         "date": "2026-12-12",
         "count": 20
@@ -76,52 +72,51 @@
       {
         "date": "2026-12-24",
         "count": 0
+      },
+      {
+        "date": "2026-12-25",
+        "count": 34
       }
     ],
     "commits": [
       {
-        "sha": "332269d5f51bb4d853e4b01ccf99f7e05c5cbfc6",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/332269d5f51bb4d853e4b01ccf99f7e05c5cbfc6",
-        "date_utc": "23 Dec 2026, 05:16 UTC",
-        "day": "2026-12-23",
-        "title": "Koya renewal: the extension touched only the students' online window. The 19 November notice's 23, 25 and 28 December institution stages are unchanged and nothing supersedes them, so the 28 December institution-forward date goes back on the card and the article deadline script as a live deadline, and the 23 December note says plainly that the department has published no new institution dates"
+        "sha": "71c1ea4fc8c2e4e5d3a458b6e54784ffa6807095",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/71c1ea4fc8c2e4e5d3a458b6e54784ffa6807095",
+        "date_utc": "25 Dec 2026, 05:59 UTC",
+        "day": "2026-12-25",
+        "title": "Anniversary post: three more figures (releases, archive, about) and the guide count dated to 23 December 2026"
       },
       {
-        "sha": "e0fc4b5b367f582f585afbe095059a5945c45c28",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e0fc4b5b367f582f585afbe095059a5945c45c28",
-        "date_utc": "23 Dec 2026, 05:04 UTC",
-        "day": "2026-12-23",
-        "title": "Record Telegram publishing state"
+        "sha": "de83f602f56797173b03cdde4a6f3be9d7f6d0e6",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/de83f602f56797173b03cdde4a6f3be9d7f6d0e6",
+        "date_utc": "25 Dec 2026, 04:21 UTC",
+        "day": "2026-12-25",
+        "title": "SCIENCE NEXT card: tag as POSTER CONTEST so it joins the home Events strip"
       },
       {
-        "sha": "d549987d93400a274c9a97b0b58f563b6e380907",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/d549987d93400a274c9a97b0b58f563b6e380907",
-        "date_utc": "23 Dec 2026, 05:04 UTC",
-        "day": "2026-12-23",
-        "title": "Record Telegram publishing state"
+        "sha": "b8a53d2d791178b03669565560ce886e85d7f8bf",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b8a53d2d791178b03669565560ce886e85d7f8bf",
+        "date_utc": "25 Dec 2026, 04:15 UTC",
+        "day": "2026-12-25",
+        "title": "Publish SCIENCE NEXT poster competition 2027 guide with five official figures, Events card, 15 January deadline"
       },
       {
-        "sha": "81d13f4348ac29b6cb266fc685b04eb28a446af5",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/81d13f4348ac29b6cb266fc685b04eb28a446af5",
-        "date_utc": "23 Dec 2026, 05:04 UTC",
-        "day": "2026-12-23",
-        "title": "Record Telegram publishing state"
+        "sha": "61013afb30613171920dd43512754179ecfcf3aa",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/61013afb30613171920dd43512754179ecfcf3aa",
+        "date_utc": "25 Dec 2026, 04:12 UTC",
+        "day": "2026-12-25",
+        "title": "Add assets/science-next-2027/status-1080x1920.png"
       },
       {
-        "sha": "06041cfdeb98bad29be4e3f88cbaf5cae89ea157",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/06041cfdeb98bad29be4e3f88cbaf5cae89ea157",
-        "date_utc": "23 Dec 2026, 05:04 UTC",
-        "day": "2026-12-23",
-        "title": "Anniversary recap: say posts rather than guides for the 790 figure, which is the count of post pages in the sitemap and reads differently from the library page's own card count, and match the structured-data author to the byline the build renders"
+        "sha": "6f8db8a6d77c05c7dc3c399564b4f236d20629d6",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/6f8db8a6d77c05c7dc3c399564b4f236d20629d6",
+        "date_utc": "25 Dec 2026, 04:12 UTC",
+        "day": "2026-12-25",
+        "title": "Add assets/science-next-2027/teaser-1080.png"
       }
     ],
-    "commit_total": 217,
+    "commit_total": 208,
     "calendar": [
-      {
-        "date": "2026-09-25",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-26",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-12-24",
         "level": 0,
         "count": 0
+      },
+      {
+        "date": "2026-12-25",
+        "level": 1,
+        "count": 27
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",

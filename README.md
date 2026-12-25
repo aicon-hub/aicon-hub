@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 776 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 777 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/aicon-two-years-anniversary-2024-to-2026-recap-guide.html">AiCoN is 2 today</a><br>
-<a href="https://aicon-hub.github.io/posts/ibrahim-sulaiman-sait-urdu-scholarship-2026-27-rs-1000-apply-by-10-december-guide.html">Ibrahim Sulaiman Sait Urdu Scholarship 2026-27: Rs 1,000 for A+ in Urdu, last date extended to 14 January</a><br>
-<a href="https://aicon-hub.github.io/posts/one-million-prompters-free-ai-course-certificate-dubai.html">One Million Prompters: a free AI course with a certificate</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition-2027-classes-6-to-8-15-january-guide.html">SCIENCE NEXT poster competition 2027: Classes VI to VIII, entries close 15 January</a><br>
+<a href="https://aicon-hub.github.io/posts/ch-muhammedkoya-scholarship-fresh-2026-27-kerala-girl-students-5-january-guide.html">C. H. Muhammedkoya Scholarship 2026-27 fresh applications: ₹5,000 to ₹7,000 a year</a><br>
+<a href="https://aicon-hub.github.io/posts/tata-building-india-digital-mini-essays-pledge-win-ipad-guide.html">Tata Building India Digital Mini Essays: pledge for India, win an iPad every month</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
