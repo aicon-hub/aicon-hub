@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 788 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 798 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/ncpcr-draft-guidelines-children-social-media-gaming-comments-20-january-2027-guide.html">Your child&#x27;s social media: NCPCR&#x27;s draft rules, and the 20 January 2027 deadline to comment</a><br>
-<a href="https://aicon-hub.github.io/posts/fast-ds-2026-foreign-assets-disclosure-form-1-deadline-31-december-2026-guide.html">Unreported foreign assets: the FAST-DS window closes on 31 December 2026</a><br>
-<a href="https://aicon-hub.github.io/posts/belated-itr-ay-2026-27-last-date-31-december-2026-late-fee-interest-guide.html">Belated return for AY 2026-27: 31 December 2026 is the last date, and this is what late filing costs</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/rbi-transaction-alerts-500-sms-email-rule-1-january-2027-guide.html">Your bank&#x27;s SMS alerts change on 1 January: what stops for payments under Rs 500</a><br>
+<a href="https://aicon-hub.github.io/posts/gemini-gems-removed-skills-recreate-import-guide.html">Gemini Gems are gone: how to get your saved instructions back as skills</a><br>
+<a href="https://aicon-hub.github.io/posts/kerala-school-kalolsavam-2027-january-4-8-ernakulam-249-events-26-venues-guide.html">Kerala school kalolsavam: 4 to 8 January, 249 events across 26 venues in Kochi</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
