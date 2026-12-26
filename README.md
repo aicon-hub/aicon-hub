@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 782 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 788 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/google-research-visuals-skill-html-svg-charts-nano-banana-3-guide.html">Google’s research-visuals skill: clean HTML/SVG charts, Nano Banana 3 cutaways, and the 78-of-80 figure</a><br>
-<a href="https://aicon-hub.github.io/posts/serv00-free-hosting-3gb-100-websites-signup-rules-guide.html">Serv00 free hosting: 3 GB, 100 websites, and the rules that can delete your account</a><br>
-<a href="https://aicon-hub.github.io/posts/gemini-helium-price-thinking-levels-india-availability-guide.html">Gemini Helium: Google’s cheaper fast model, what it costs in rupees, and where you can use it</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/ncpcr-draft-guidelines-children-social-media-gaming-comments-20-january-2027-guide.html">Your child&#x27;s social media: NCPCR&#x27;s draft rules, and the 20 January 2027 deadline to comment</a><br>
+<a href="https://aicon-hub.github.io/posts/fast-ds-2026-foreign-assets-disclosure-form-1-deadline-31-december-2026-guide.html">Unreported foreign assets: the FAST-DS window closes on 31 December 2026</a><br>
+<a href="https://aicon-hub.github.io/posts/belated-itr-ay-2026-27-last-date-31-december-2026-late-fee-interest-guide.html">Belated return for AY 2026-27: 31 December 2026 is the last date, and this is what late filing costs</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
