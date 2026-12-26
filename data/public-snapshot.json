@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2026-12-25 20:40 UTC",
-  "checked_at_ist": "26 Dec 2026, 02:10 AM IST",
-  "archive_entries": 777,
+  "checked_at_utc": "2026-12-26 01:22 UTC",
+  "checked_at_ist": "26 Dec 2026, 06:52 AM IST",
+  "archive_entries": 782,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "STPI logo design contest 2026: ₹25,000 for a bilingual Hindi and English logo, entries close 14 January 2027",
-      "url": "https://aicon-hub.github.io/posts/stpi-logo-design-contest-2026-rs-25000-bilingual-hindi-english-logo-indian-citizens-14-january-2027-guide.html"
+      "title": "Google’s research-visuals skill: clean HTML/SVG charts, Nano Banana 3 cutaways, and the 78-of-80 figure",
+      "url": "https://aicon-hub.github.io/posts/google-research-visuals-skill-html-svg-charts-nano-banana-3-guide.html"
     },
     {
-      "title": "ISRO START 2027: free three-week space course on the Moon, institutes register by 15 January",
-      "url": "https://aicon-hub.github.io/posts/isro-start-2027-free-three-week-space-course-moon-theme-institutes-register-by-15-january-guide.html"
+      "title": "Serv00 free hosting: 3 GB, 100 websites, and the rules that can delete your account",
+      "url": "https://aicon-hub.github.io/posts/serv00-free-hosting-3gb-100-websites-signup-rules-guide.html"
     },
     {
-      "title": "SCIENCE NEXT poster competition 2027: Classes VI to VIII, entries close 15 January",
-      "url": "https://aicon-hub.github.io/posts/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition-2027-classes-6-to-8-15-january-guide.html"
+      "title": "Gemini Helium: Google’s cheaper fast model, what it costs in rupees, and where you can use it",
+      "url": "https://aicon-hub.github.io/posts/gemini-helium-price-thinking-levels-india-availability-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-12-12",
-        "count": 20
-      },
       {
         "date": "2026-12-13",
         "count": 36
@@ -75,53 +71,52 @@
       },
       {
         "date": "2026-12-25",
-        "count": 60
+        "count": 73
+      },
+      {
+        "date": "2026-12-26",
+        "count": 16
       }
     ],
     "commits": [
       {
-        "sha": "cbbe0e4de6ffc10644a89e40dea3ee1a3c0970fe",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cbbe0e4de6ffc10644a89e40dea3ee1a3c0970fe",
-        "date_utc": "25 Dec 2026, 19:23 UTC",
-        "day": "2026-12-25",
-        "title": "Remove the KLILF 2027 quiz guide (registration closed 25 December, no extension): archived, card and sitemap entry removed"
+        "sha": "b086205a86ed2f1ee7d704c4ace8da416d8d0f0e",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b086205a86ed2f1ee7d704c4ace8da416d8d0f0e",
+        "date_utc": "26 Dec 2026, 01:14 UTC",
+        "day": "2026-12-26",
+        "title": "Publish Google research-visuals skill guide with six figures including the demo video, AI tools card and sitemap entry"
       },
       {
-        "sha": "a4248f7ec5900e6255e160564d4ca461464d8995",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a4248f7ec5900e6255e160564d4ca461464d8995",
-        "date_utc": "25 Dec 2026, 16:24 UTC",
-        "day": "2026-12-25",
-        "title": "Viksit Bharat essay guide: rupee symbols, MY Bharat entry section, painting cross-link, sources recheck; dateModified 25 Dec"
+        "sha": "531340bb20375d165127c108fa800f4130dd1522",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/531340bb20375d165127c108fa800f4130dd1522",
+        "date_utc": "26 Dec 2026, 01:14 UTC",
+        "day": "2026-12-26",
+        "title": "Serv00 guide: literal curly apostrophe in the JSON-LD description instead of the \\u2019 escape"
       },
       {
-        "sha": "3b4c10679385de6bdcdeaad6cc758e85fd6051b6",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3b4c10679385de6bdcdeaad6cc758e85fd6051b6",
-        "date_utc": "25 Dec 2026, 13:42 UTC",
-        "day": "2026-12-25",
-        "title": "Add watchdog that revives the reader chain after a cancelled or failed run"
+        "sha": "5fc3f2f12aa4b3b9dde2a325e09eb905c41fd6bb",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5fc3f2f12aa4b3b9dde2a325e09eb905c41fd6bb",
+        "date_utc": "26 Dec 2026, 01:12 UTC",
+        "day": "2026-12-26",
+        "title": "Add research-visuals poster status-1080x1920.png"
       },
       {
-        "sha": "cd6222c6b3eab8e4e0f1d3ad1415870416360d9b",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/cd6222c6b3eab8e4e0f1d3ad1415870416360d9b",
-        "date_utc": "25 Dec 2026, 13:28 UTC",
-        "day": "2026-12-25",
-        "title": "Duplicate guard: title-only line in the build; remove the five unreferenced STPI figure files left by the moved post"
+        "sha": "d51028c1211daeab19f2fb705e6dbe932d5944e7",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/d51028c1211daeab19f2fb705e6dbe932d5944e7",
+        "date_utc": "26 Dec 2026, 01:12 UTC",
+        "day": "2026-12-26",
+        "title": "Add research-visuals poster teaser-1080.png"
       },
       {
-        "sha": "11fb2ba5a9aced4435ebcaa7a8c992a1c8cd5dc0",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/11fb2ba5a9aced4435ebcaa7a8c992a1c8cd5dc0",
-        "date_utc": "25 Dec 2026, 13:26 UTC",
-        "day": "2026-12-25",
-        "title": "Add a duplicate guard (check_duplicate.py plus a build report) and remove the two unused STPI posters"
+        "sha": "b9a8b9a6f56297349173f7d2d1f901370e4e9779",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b9a8b9a6f56297349173f7d2d1f901370e4e9779",
+        "date_utc": "26 Dec 2026, 01:09 UTC",
+        "day": "2026-12-26",
+        "title": "Publish Serv00 free hosting guide with five official figures, PC tools card and sitemap entry"
       }
     ],
-    "commit_total": 234,
+    "commit_total": 243,
     "calendar": [
-      {
-        "date": "2026-09-26",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-27",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2026-12-25",
         "level": 1,
         "count": 32
+      },
+      {
+        "date": "2026-12-26",
+        "level": 1,
+        "count": 16
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
