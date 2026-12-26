@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 798 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 800 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/rbi-transaction-alerts-500-sms-email-rule-1-january-2027-guide.html">Your bank&#x27;s SMS alerts change on 1 January: what stops for payments under Rs 500</a><br>
-<a href="https://aicon-hub.github.io/posts/gemini-gems-removed-skills-recreate-import-guide.html">Gemini Gems are gone: how to get your saved instructions back as skills</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-school-kalolsavam-2027-january-4-8-ernakulam-249-events-26-venues-guide.html">Kerala school kalolsavam: 4 to 8 January, 249 events across 26 venues in Kochi</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/android-developer-verification-2027-apk-install-sideload-guide.html">Android developer verification: what changes when you install an app in 2027</a><br>
+<a href="https://aicon-hub.github.io/posts/download-gemini-chatgpt-claude-chat-history-export-guide.html">How to download a copy of your Gemini, ChatGPT and Claude chats</a><br>
+<a href="https://aicon-hub.github.io/posts/rbi-transaction-alerts-500-sms-email-rule-1-january-2027-guide.html">Your bank&#x27;s SMS alerts change on 1 January: what stops for payments under Rs 500</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>

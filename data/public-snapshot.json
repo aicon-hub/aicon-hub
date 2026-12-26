@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2026-12-26 14:59 UTC",
-  "checked_at_ist": "26 Dec 2026, 08:29 PM IST",
-  "archive_entries": 798,
+  "checked_at_utc": "2026-12-26 19:29 UTC",
+  "checked_at_ist": "27 Dec 2026, 12:59 AM IST",
+  "archive_entries": 800,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
+      "title": "Android developer verification: what changes when you install an app in 2027",
+      "url": "https://aicon-hub.github.io/posts/android-developer-verification-2027-apk-install-sideload-guide.html"
+    },
+    {
+      "title": "How to download a copy of your Gemini, ChatGPT and Claude chats",
+      "url": "https://aicon-hub.github.io/posts/download-gemini-chatgpt-claude-chat-history-export-guide.html"
+    },
+    {
       "title": "Your bank's SMS alerts change on 1 January: what stops for payments under Rs 500",
       "url": "https://aicon-hub.github.io/posts/rbi-transaction-alerts-500-sms-email-rule-1-january-2027-guide.html"
-    },
-    {
-      "title": "Gemini Gems are gone: how to get your saved instructions back as skills",
-      "url": "https://aicon-hub.github.io/posts/gemini-gems-removed-skills-recreate-import-guide.html"
-    },
-    {
-      "title": "Kerala school kalolsavam: 4 to 8 January, 249 events across 26 venues in Kochi",
-      "url": "https://aicon-hub.github.io/posts/kerala-school-kalolsavam-2027-january-4-8-ernakulam-249-events-26-venues-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-26",
-        "count": 214
+        "count": 236
       }
     ],
     "commits": [
       {
-        "sha": "6d3d15233144b94f67a4682d381b787e78d8478e",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/6d3d15233144b94f67a4682d381b787e78d8478e",
-        "date_utc": "26 Dec 2026, 14:57 UTC",
+        "sha": "29952b671fa3ae7bb32162b849f313d0649c43ee",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/29952b671fa3ae7bb32162b849f313d0649c43ee",
+        "date_utc": "26 Dec 2026, 18:54 UTC",
+        "day": "2026-12-26",
+        "title": "New post: Locked out of your Google account, three things to set up first"
+      },
+      {
+        "sha": "600b9428176a8d6d912d3b93049b56cf7f14b276",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/600b9428176a8d6d912d3b93049b56cf7f14b276",
+        "date_utc": "26 Dec 2026, 17:56 UTC",
+        "day": "2026-12-26",
+        "title": "Remove the duplicated Funded Abroad footer div from ten posts"
+      },
+      {
+        "sha": "de1f18580b6e21b92efc5d94e47b04a90d102195",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/de1f18580b6e21b92efc5d94e47b04a90d102195",
+        "date_utc": "26 Dec 2026, 17:55 UTC",
         "day": "2026-12-26",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "f83b83692f282cdbb3d3e79fae14e224ead6034a",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f83b83692f282cdbb3d3e79fae14e224ead6034a",
-        "date_utc": "26 Dec 2026, 14:57 UTC",
+        "sha": "2ba00e68d2c28a8456a476071620ee173edb0171",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2ba00e68d2c28a8456a476071620ee173edb0171",
+        "date_utc": "26 Dec 2026, 17:54 UTC",
         "day": "2026-12-26",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "3294c9d984bbfbd8db2ef8003136912f508aeb6e",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3294c9d984bbfbd8db2ef8003136912f508aeb6e",
-        "date_utc": "26 Dec 2026, 14:57 UTC",
-        "day": "2026-12-26",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "580c50c51b8333dfa6fc1134df85898b92526beb",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/580c50c51b8333dfa6fc1134df85898b92526beb",
-        "date_utc": "26 Dec 2026, 14:57 UTC",
-        "day": "2026-12-26",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "ab8d167f70fbda1608b4ac3a3d1657f7e43c58a7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ab8d167f70fbda1608b4ac3a3d1657f7e43c58a7",
-        "date_utc": "26 Dec 2026, 14:57 UTC",
+        "sha": "07c0d54699b1185c4fd94d22e52b7885c9fbad0c",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/07c0d54699b1185c4fd94d22e52b7885c9fbad0c",
+        "date_utc": "26 Dec 2026, 17:54 UTC",
         "day": "2026-12-26",
         "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 441,
+    "commit_total": 463,
     "calendar": [
       {
         "date": "2026-09-27",
@@ -570,7 +570,7 @@
       {
         "date": "2026-12-26",
         "level": 2,
-        "count": 137
+        "count": 157
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
