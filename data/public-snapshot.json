@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-27 18:57 UTC",
-  "checked_at_ist": "28 Dec 2026, 12:27 AM IST",
+  "checked_at_utc": "2026-12-27 22:58 UTC",
+  "checked_at_ist": "28 Dec 2026, 04:28 AM IST",
   "archive_entries": 800,
   "homepage_status": 200,
   "stars": 2,
@@ -75,10 +75,31 @@
       },
       {
         "date": "2026-12-27",
-        "count": 190
+        "count": 193
       }
     ],
     "commits": [
+      {
+        "sha": "aa1dd460d2d7b6294ea572448e237ffcaf1f1b1d",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/aa1dd460d2d7b6294ea572448e237ffcaf1f1b1d",
+        "date_utc": "27 Dec 2026, 19:37 UTC",
+        "day": "2026-12-27",
+        "title": "Note on d71bc2dc: the owner approved the post-card sweep fix on 28 December, so the fix is live; main rejects force-push, so its message keeps the staging note"
+      },
+      {
+        "sha": "d71bc2dcecde69a4d9c2bf2374503991c73fb5c2",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/d71bc2dcecde69a4d9c2bf2374503991c73fb5c2",
+        "date_utc": "27 Dec 2026, 19:35 UTC",
+        "day": "2026-12-27",
+        "title": "Let the home page read the newer post-card listing format: latest grid and deadline sweep now include it (not pushed, awaiting owner approval)"
+      },
+      {
+        "sha": "5d076b042e0c197446907ee52a8135c51cac7bd5",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5d076b042e0c197446907ee52a8135c51cac7bd5",
+        "date_utc": "27 Dec 2026, 19:30 UTC",
+        "day": "2026-12-27",
+        "title": "Remove the IMD poster painting competition post: page, card and sitemap entry (deadline passed 27 December 2026, 23:45 IST, no extension)"
+      },
       {
         "sha": "ab42f2e97e61e6a37123bf13ab80b0bd6b9e6db6",
         "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ab42f2e97e61e6a37123bf13ab80b0bd6b9e6db6",
@@ -92,30 +113,9 @@
         "date_utc": "27 Dec 2026, 17:57 UTC",
         "day": "2026-12-27",
         "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "a66dac88d4cb98ba1504dc8f958eab8ba91acbd9",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a66dac88d4cb98ba1504dc8f958eab8ba91acbd9",
-        "date_utc": "27 Dec 2026, 17:57 UTC",
-        "day": "2026-12-27",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "b7912121e363f1a84b71f087591166f0acd82adb",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b7912121e363f1a84b71f087591166f0acd82adb",
-        "date_utc": "27 Dec 2026, 17:57 UTC",
-        "day": "2026-12-27",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "49c6de9a677a477aec6191153ab09be069a50845",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/49c6de9a677a477aec6191153ab09be069a50845",
-        "date_utc": "27 Dec 2026, 17:57 UTC",
-        "day": "2026-12-27",
-        "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 636,
+    "commit_total": 639,
     "calendar": [
       {
         "date": "2026-09-28",
