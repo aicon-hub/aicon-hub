@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-28 11:54 UTC",
-  "checked_at_ist": "28 Dec 2026, 05:24 PM IST",
+  "checked_at_utc": "2026-12-28 22:44 UTC",
+  "checked_at_ist": "29 Dec 2026, 04:14 AM IST",
   "archive_entries": 800,
   "homepage_status": 200,
   "stars": 2,
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-28",
-        "count": 112
+        "count": 154
       }
     ],
     "commits": [
       {
-        "sha": "67aa0459703da700e06bf18a2e52c947fb848b18",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/67aa0459703da700e06bf18a2e52c947fb848b18",
-        "date_utc": "28 Dec 2026, 11:52 UTC",
+        "sha": "3b532a5a20ae7e432aa6cbea675452319d0c9d4d",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3b532a5a20ae7e432aa6cbea675452319d0c9d4d",
+        "date_utc": "28 Dec 2026, 17:18 UTC",
         "day": "2026-12-28",
-        "title": "Point the Android scam detection channel square at the same new poster so the two copies match"
+        "title": "Delete the duplicate alt poster name now that the original poster URL serves correctly"
       },
       {
-        "sha": "1121fbea733b2bc15f068dbf8e653a529f660724",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1121fbea733b2bc15f068dbf8e653a529f660724",
-        "date_utc": "28 Dec 2026, 11:48 UTC",
-        "day": "2026-12-28",
-        "title": "Replace the Android scam detection square poster with the version built from a real post image"
-      },
-      {
-        "sha": "b6b084bde0ced543a2f97ed4b312bbf865fe6a53",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b6b084bde0ced543a2f97ed4b312bbf865fe6a53",
-        "date_utc": "28 Dec 2026, 10:53 UTC",
+        "sha": "195d7426fd07654f69914aefe69dcef6a8552ed0",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/195d7426fd07654f69914aefe69dcef6a8552ed0",
+        "date_utc": "28 Dec 2026, 17:17 UTC",
         "day": "2026-12-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "bec56024777259356a6782ae29a47620a0ba2e5e",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/bec56024777259356a6782ae29a47620a0ba2e5e",
-        "date_utc": "28 Dec 2026, 10:52 UTC",
+        "sha": "043cdff7c18954f04611302a3fb6d37eae9e389b",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/043cdff7c18954f04611302a3fb6d37eae9e389b",
+        "date_utc": "28 Dec 2026, 17:17 UTC",
         "day": "2026-12-28",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "7e049cc58cfe0a603de768b69ac118e52fe2ddde",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7e049cc58cfe0a603de768b69ac118e52fe2ddde",
-        "date_utc": "28 Dec 2026, 10:52 UTC",
+        "sha": "e08268b2ca843250acdbc4227983dedc5e5492fd",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e08268b2ca843250acdbc4227983dedc5e5492fd",
+        "date_utc": "28 Dec 2026, 17:17 UTC",
         "day": "2026-12-28",
         "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "3212b9a5ed9e1484aa46d86143ff26f548c0a474",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3212b9a5ed9e1484aa46d86143ff26f548c0a474",
+        "date_utc": "28 Dec 2026, 17:14 UTC",
+        "day": "2026-12-28",
+        "title": "Add alternate filename for Telegram fetch of tel poster"
       }
     ],
-    "commit_total": 744,
+    "commit_total": 786,
     "calendar": [
       {
         "date": "2026-09-29",
@@ -570,7 +570,7 @@
       {
         "date": "2026-12-28",
         "level": 1,
-        "count": 1
+        "count": 2
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
