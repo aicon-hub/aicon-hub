@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-28 22:44 UTC",
-  "checked_at_ist": "29 Dec 2026, 04:14 AM IST",
+  "checked_at_utc": "2026-12-29 04:43 UTC",
+  "checked_at_ist": "29 Dec 2026, 10:13 AM IST",
   "archive_entries": 800,
   "homepage_status": 200,
   "stars": 2,
@@ -21,10 +21,6 @@
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-12-15",
-        "count": 47
-      },
       {
         "date": "2026-12-16",
         "count": 13
@@ -76,52 +72,51 @@
       {
         "date": "2026-12-28",
         "count": 154
+      },
+      {
+        "date": "2026-12-29",
+        "count": 31
       }
     ],
     "commits": [
       {
-        "sha": "3b532a5a20ae7e432aa6cbea675452319d0c9d4d",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3b532a5a20ae7e432aa6cbea675452319d0c9d4d",
-        "date_utc": "28 Dec 2026, 17:18 UTC",
-        "day": "2026-12-28",
-        "title": "Delete the duplicate alt poster name now that the original poster URL serves correctly"
+        "sha": "0c002e6928cc8cb8a3978f673be4e8f1e9d37c7c",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0c002e6928cc8cb8a3978f673be4e8f1e9d37c7c",
+        "date_utc": "29 Dec 2026, 04:43 UTC",
+        "day": "2026-12-29",
+        "title": "Replace the CERT-In square poster with the rebuilt file"
       },
       {
-        "sha": "195d7426fd07654f69914aefe69dcef6a8552ed0",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/195d7426fd07654f69914aefe69dcef6a8552ed0",
-        "date_utc": "28 Dec 2026, 17:17 UTC",
-        "day": "2026-12-28",
+        "sha": "de9e1a92e7b5282ea8e8e586db315bc5270d4abb",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/de9e1a92e7b5282ea8e8e586db315bc5270d4abb",
+        "date_utc": "29 Dec 2026, 04:41 UTC",
+        "day": "2026-12-29",
+        "title": "Add CERT-In Apple advisory guide on the version to install, the device split and the one-way update, with five official screenshots, card and sitemap entry"
+      },
+      {
+        "sha": "2cea1bcfb44b0cbfd37b1d5475a2db09e01ae5f7",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2cea1bcfb44b0cbfd37b1d5475a2db09e01ae5f7",
+        "date_utc": "29 Dec 2026, 04:33 UTC",
+        "day": "2026-12-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "043cdff7c18954f04611302a3fb6d37eae9e389b",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/043cdff7c18954f04611302a3fb6d37eae9e389b",
-        "date_utc": "28 Dec 2026, 17:17 UTC",
-        "day": "2026-12-28",
+        "sha": "ba55c1374f318acea505a98ca036db533a2b3741",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ba55c1374f318acea505a98ca036db533a2b3741",
+        "date_utc": "29 Dec 2026, 04:33 UTC",
+        "day": "2026-12-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "e08268b2ca843250acdbc4227983dedc5e5492fd",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e08268b2ca843250acdbc4227983dedc5e5492fd",
-        "date_utc": "28 Dec 2026, 17:17 UTC",
-        "day": "2026-12-28",
+        "sha": "c214aed769ec887c2ad970c8529a3363609cfa04",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c214aed769ec887c2ad970c8529a3363609cfa04",
+        "date_utc": "29 Dec 2026, 04:33 UTC",
+        "day": "2026-12-29",
         "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "3212b9a5ed9e1484aa46d86143ff26f548c0a474",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3212b9a5ed9e1484aa46d86143ff26f548c0a474",
-        "date_utc": "28 Dec 2026, 17:14 UTC",
-        "day": "2026-12-28",
-        "title": "Add alternate filename for Telegram fetch of tel poster"
       }
     ],
-    "commit_total": 786,
+    "commit_total": 770,
     "calendar": [
-      {
-        "date": "2026-09-29",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-09-30",
         "level": 0,
@@ -569,6 +564,11 @@
       },
       {
         "date": "2026-12-28",
+        "level": 1,
+        "count": 2
+      },
+      {
+        "date": "2026-12-29",
         "level": 1,
         "count": 2
       }
