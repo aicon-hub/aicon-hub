@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-29 04:43 UTC",
-  "checked_at_ist": "29 Dec 2026, 10:13 AM IST",
+  "checked_at_utc": "2026-12-29 13:43 UTC",
+  "checked_at_ist": "29 Dec 2026, 07:13 PM IST",
   "archive_entries": 800,
   "homepage_status": 200,
   "stars": 2,
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-29",
-        "count": 31
+        "count": 119
       }
     ],
     "commits": [
       {
-        "sha": "0c002e6928cc8cb8a3978f673be4e8f1e9d37c7c",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/0c002e6928cc8cb8a3978f673be4e8f1e9d37c7c",
-        "date_utc": "29 Dec 2026, 04:43 UTC",
-        "day": "2026-12-29",
-        "title": "Replace the CERT-In square poster with the rebuilt file"
-      },
-      {
-        "sha": "de9e1a92e7b5282ea8e8e586db315bc5270d4abb",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/de9e1a92e7b5282ea8e8e586db315bc5270d4abb",
-        "date_utc": "29 Dec 2026, 04:41 UTC",
-        "day": "2026-12-29",
-        "title": "Add CERT-In Apple advisory guide on the version to install, the device split and the one-way update, with five official screenshots, card and sitemap entry"
-      },
-      {
-        "sha": "2cea1bcfb44b0cbfd37b1d5475a2db09e01ae5f7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2cea1bcfb44b0cbfd37b1d5475a2db09e01ae5f7",
-        "date_utc": "29 Dec 2026, 04:33 UTC",
+        "sha": "f1b321dd131993f44f539fc11ba510fad5ead853",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f1b321dd131993f44f539fc11ba510fad5ead853",
+        "date_utc": "29 Dec 2026, 13:42 UTC",
         "day": "2026-12-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "ba55c1374f318acea505a98ca036db533a2b3741",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ba55c1374f318acea505a98ca036db533a2b3741",
-        "date_utc": "29 Dec 2026, 04:33 UTC",
+        "sha": "3859a1e498916173be71cd3b8ae918f06f86cbf9",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3859a1e498916173be71cd3b8ae918f06f86cbf9",
+        "date_utc": "29 Dec 2026, 13:42 UTC",
         "day": "2026-12-29",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "c214aed769ec887c2ad970c8529a3363609cfa04",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/c214aed769ec887c2ad970c8529a3363609cfa04",
-        "date_utc": "29 Dec 2026, 04:33 UTC",
+        "sha": "10bd32ae5f7dc95cef7dca6ff0049b9062cd3167",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/10bd32ae5f7dc95cef7dca6ff0049b9062cd3167",
+        "date_utc": "29 Dec 2026, 13:42 UTC",
+        "day": "2026-12-29",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "4867711345b5c74de996bf2ba222c34de0709f85",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4867711345b5c74de996bf2ba222c34de0709f85",
+        "date_utc": "29 Dec 2026, 13:42 UTC",
+        "day": "2026-12-29",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "74cddea9f69b5f1e3089f59ab5643ee5fa49a849",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/74cddea9f69b5f1e3089f59ab5643ee5fa49a849",
+        "date_utc": "29 Dec 2026, 13:42 UTC",
         "day": "2026-12-29",
         "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 770,
+    "commit_total": 858,
     "calendar": [
       {
         "date": "2026-09-30",
@@ -570,7 +570,7 @@
       {
         "date": "2026-12-29",
         "level": 1,
-        "count": 2
+        "count": 14
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
