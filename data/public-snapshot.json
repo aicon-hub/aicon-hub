@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-31 15:28 UTC",
-  "checked_at_ist": "31 Dec 2026, 08:58 PM IST",
-  "archive_entries": 799,
+  "checked_at_utc": "2026-12-31 21:58 UTC",
+  "checked_at_ist": "01 Jan 2027, 03:28 AM IST",
+  "archive_entries": 797,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
@@ -75,47 +75,47 @@
       },
       {
         "date": "2026-12-31",
-        "count": 124
+        "count": 151
       }
     ],
     "commits": [
       {
-        "sha": "6e14500b6391ac5f78010b390e15ffcb8593aece",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/6e14500b6391ac5f78010b390e15ffcb8593aece",
-        "date_utc": "31 Dec 2026, 14:31 UTC",
+        "sha": "1d5d77f88484f5bb28df3a92082e0ea430cb1731",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/1d5d77f88484f5bb28df3a92082e0ea430cb1731",
+        "date_utc": "31 Dec 2026, 19:35 UTC",
+        "day": "2026-12-31",
+        "title": "Remove the two closed 31 December competition guides, mark the closed student windows"
+      },
+      {
+        "sha": "f725dbd55a46bc7e44eca7e8f9b1661552767f51",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/f725dbd55a46bc7e44eca7e8f9b1661552767f51",
+        "date_utc": "31 Dec 2026, 18:32 UTC",
         "day": "2026-12-31",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "54bfab1bf886be3806a5de46df0b9818791a86d1",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/54bfab1bf886be3806a5de46df0b9818791a86d1",
-        "date_utc": "31 Dec 2026, 14:31 UTC",
+        "sha": "2559515d7f0f7f07752d910c6d4b24f7b7734e6f",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/2559515d7f0f7f07752d910c6d4b24f7b7734e6f",
+        "date_utc": "31 Dec 2026, 18:32 UTC",
         "day": "2026-12-31",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "b734e2e0269539ddbdb2f842cdc9c4536e738ac7",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/b734e2e0269539ddbdb2f842cdc9c4536e738ac7",
-        "date_utc": "31 Dec 2026, 14:30 UTC",
+        "sha": "5a640183dbe4d4035a3736760f24972ac521d764",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/5a640183dbe4d4035a3736760f24972ac521d764",
+        "date_utc": "31 Dec 2026, 18:31 UTC",
         "day": "2026-12-31",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "a448c13e0e6de59ce47d0b198ebfb7aeff793762",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/a448c13e0e6de59ce47d0b198ebfb7aeff793762",
-        "date_utc": "31 Dec 2026, 14:30 UTC",
-        "day": "2026-12-31",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "84d36a8092c735c8f225b1eefdbb373191dbab6b",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/84d36a8092c735c8f225b1eefdbb373191dbab6b",
-        "date_utc": "31 Dec 2026, 14:30 UTC",
+        "sha": "3ff1f4e9c5166e0f55d3c756a2ebae2fdc1fe6bd",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/3ff1f4e9c5166e0f55d3c756a2ebae2fdc1fe6bd",
+        "date_utc": "31 Dec 2026, 18:31 UTC",
         "day": "2026-12-31",
         "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 1187,
+    "commit_total": 1214,
     "calendar": [
       {
         "date": "2026-10-02",
