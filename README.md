@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 813 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 816 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/firefox-switch-from-chrome-import-bookmarks-passwords-default-browser-guide.html">Chrome to Firefox</a><br>
-<a href="https://aicon-hub.github.io/posts/kerala-water-authority-etapp-new-water-connection-online-application-guide.html">Kerala Water Authority eTapp</a><br>
-<a href="https://aicon-hub.github.io/posts/irctc-tatkal-booking-timings-charges-four-passengers-no-refund-guide.html">IRCTC Tatkal in six points</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/samsung-maintenance-mode-galaxy-repair-hide-photos-messages-accounts-guide.html">Samsung Maintenance mode</a><br>
+<a href="https://aicon-hub.github.io/posts/smam-farm-machinery-subsidy-kerala-fourth-phase-applications-6-to-20-january-lottery-21-january-guide.html">Farm machinery subsidy: Kerala&#x27;s fourth phase opens 6 January, closes 20 January</a><br>
+<a href="https://aicon-hub.github.io/posts/fastag-blacklist-exception-codes-kyc-validity-one-vehicle-one-tag-1033-guide.html">FASTag: why a tag is refused</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
