@@ -1,22 +1,22 @@
 {
-  "checked_at_utc": "2027-01-02 07:54 UTC",
-  "checked_at_ist": "02 Jan 2027, 01:24 PM IST",
-  "archive_entries": 804,
+  "checked_at_utc": "2027-01-02 15:30 UTC",
+  "checked_at_ist": "02 Jan 2027, 09:00 PM IST",
+  "archive_entries": 813,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "iPhone hotspot",
-      "url": "https://aicon-hub.github.io/posts/iphone-personal-hotspot-cellular-only-carrier-wifi-bluetooth-guide.html"
+      "title": "Chrome to Firefox",
+      "url": "https://aicon-hub.github.io/posts/firefox-switch-from-chrome-import-bookmarks-passwords-default-browser-guide.html"
     },
     {
-      "title": "Gems became skills",
-      "url": "https://aicon-hub.github.io/posts/gemini-gems-skills-transition-dates-files-guide.html"
+      "title": "Kerala Water Authority eTapp",
+      "url": "https://aicon-hub.github.io/posts/kerala-water-authority-etapp-new-water-connection-online-application-guide.html"
     },
     {
-      "title": "iPhone battery health",
-      "url": "https://aicon-hub.github.io/posts/iphone-battery-health-charge-limit-80-percent-optimised-charging-guide.html"
+      "title": "IRCTC Tatkal in six points",
+      "url": "https://aicon-hub.github.io/posts/irctc-tatkal-booking-timings-charges-four-passengers-no-refund-guide.html"
     }
   ],
   "activity": {
@@ -75,47 +75,47 @@
       },
       {
         "date": "2027-01-02",
-        "count": 69
+        "count": 124
       }
     ],
     "commits": [
       {
-        "sha": "fc335c0aa51e9354e8e8898c93806d505e03aa46",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/fc335c0aa51e9354e8e8898c93806d505e03aa46",
-        "date_utc": "02 Jan 2027, 07:53 UTC",
+        "sha": "e954118bd18bdbf65c18c857df9cc42bca13008b",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e954118bd18bdbf65c18c857df9cc42bca13008b",
+        "date_utc": "02 Jan 2027, 14:38 UTC",
         "day": "2027-01-02",
-        "title": "library: GLOBE card date to 30 November 2026, matching its page"
+        "title": "Publish Chrome to Firefox switch guide (assets/ff27)"
       },
       {
-        "sha": "424831578f5dc7e7360955ecc74e1007f26dbb56",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/424831578f5dc7e7360955ecc74e1007f26dbb56",
-        "date_utc": "02 Jan 2027, 07:47 UTC",
-        "day": "2027-01-02",
-        "title": "library: move the 21 November distrochooser card below the 22 November cards"
-      },
-      {
-        "sha": "8f2026bc68b33c1aab337c9dff33370ae70c8b2d",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8f2026bc68b33c1aab337c9dff33370ae70c8b2d",
-        "date_utc": "02 Jan 2027, 07:47 UTC",
-        "day": "2027-01-02",
-        "title": "feed: sort on the day then the time when a page gives one, in builder and gate"
-      },
-      {
-        "sha": "4e279ce2a954dcb7317c2696a42d6d62486f63ba",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4e279ce2a954dcb7317c2696a42d6d62486f63ba",
-        "date_utc": "02 Jan 2027, 07:44 UTC",
+        "sha": "fddb3d33c4908ae2e903c55691e31ded1e82d25b",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/fddb3d33c4908ae2e903c55691e31ded1e82d25b",
+        "date_utc": "02 Jan 2027, 14:33 UTC",
         "day": "2027-01-02",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "eec42283ddb551a70a34503f8db1c00b6aea655d",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/eec42283ddb551a70a34503f8db1c00b6aea655d",
-        "date_utc": "02 Jan 2027, 07:44 UTC",
+        "sha": "ded0a213d2e282256f605ab9989c59437e7c8e78",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ded0a213d2e282256f605ab9989c59437e7c8e78",
+        "date_utc": "02 Jan 2027, 14:33 UTC",
+        "day": "2027-01-02",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "7ff901b28ff088ef2c11b7d10bd14b19237195ba",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/7ff901b28ff088ef2c11b7d10bd14b19237195ba",
+        "date_utc": "02 Jan 2027, 14:33 UTC",
+        "day": "2027-01-02",
+        "title": "Record Telegram publishing state"
+      },
+      {
+        "sha": "e05f7910a2686f128d129e87baeb94d3374a6e14",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/e05f7910a2686f128d129e87baeb94d3374a6e14",
+        "date_utc": "02 Jan 2027, 14:33 UTC",
         "day": "2027-01-02",
         "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 1451,
+    "commit_total": 1506,
     "calendar": [
       {
         "date": "2026-10-04",
@@ -569,8 +569,8 @@
       },
       {
         "date": "2027-01-02",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 3
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",
