@@ -1,30 +1,26 @@
 {
-  "checked_at_utc": "2027-01-01 20:05 UTC",
-  "checked_at_ist": "02 Jan 2027, 01:35 AM IST",
-  "archive_entries": 798,
+  "checked_at_utc": "2027-01-02 07:54 UTC",
+  "checked_at_ist": "02 Jan 2027, 01:24 PM IST",
+  "archive_entries": 804,
   "homepage_status": 200,
   "stars": 2,
   "forks": 0,
   "latest": [
     {
-      "title": "Unlist your number",
-      "url": "https://aicon-hub.github.io/posts/truecaller-unlist-number-what-you-lose-24-hour-guide.html"
+      "title": "iPhone hotspot",
+      "url": "https://aicon-hub.github.io/posts/iphone-personal-hotspot-cellular-only-carrier-wifi-bluetooth-guide.html"
     },
     {
-      "title": "Ration shops shut 1, 2, 3 January: what to do",
-      "url": "https://aicon-hub.github.io/posts/posts/kerala-ration-shops-closed-1-2-3-january-december-quota-4-5-january-january-distribution-6-january-guide.html"
+      "title": "Gems became skills",
+      "url": "https://aicon-hub.github.io/posts/gemini-gems-skills-transition-dates-files-guide.html"
     },
     {
-      "title": "Android developer verification: what changes when you install an app in 2027",
-      "url": "https://aicon-hub.github.io/posts/android-developer-verification-2027-apk-install-sideload-guide.html"
+      "title": "iPhone battery health",
+      "url": "https://aicon-hub.github.io/posts/iphone-battery-health-charge-limit-80-percent-optimised-charging-guide.html"
     }
   ],
   "activity": {
     "commit_days": [
-      {
-        "date": "2026-12-19",
-        "count": 1
-      },
       {
         "date": "2026-12-20",
         "count": 4
@@ -75,53 +71,52 @@
       },
       {
         "date": "2027-01-01",
-        "count": 154
+        "count": 171
+      },
+      {
+        "date": "2027-01-02",
+        "count": 69
       }
     ],
     "commits": [
       {
-        "sha": "82db6f73c53c883fa8aef1f88e2d7537cca1c2ff",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/82db6f73c53c883fa8aef1f88e2d7537cca1c2ff",
-        "date_utc": "01 Jan 2027, 17:06 UTC",
-        "day": "2027-01-01",
+        "sha": "fc335c0aa51e9354e8e8898c93806d505e03aa46",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/fc335c0aa51e9354e8e8898c93806d505e03aa46",
+        "date_utc": "02 Jan 2027, 07:53 UTC",
+        "day": "2027-01-02",
+        "title": "library: GLOBE card date to 30 November 2026, matching its page"
+      },
+      {
+        "sha": "424831578f5dc7e7360955ecc74e1007f26dbb56",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/424831578f5dc7e7360955ecc74e1007f26dbb56",
+        "date_utc": "02 Jan 2027, 07:47 UTC",
+        "day": "2027-01-02",
+        "title": "library: move the 21 November distrochooser card below the 22 November cards"
+      },
+      {
+        "sha": "8f2026bc68b33c1aab337c9dff33370ae70c8b2d",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/8f2026bc68b33c1aab337c9dff33370ae70c8b2d",
+        "date_utc": "02 Jan 2027, 07:47 UTC",
+        "day": "2027-01-02",
+        "title": "feed: sort on the day then the time when a page gives one, in builder and gate"
+      },
+      {
+        "sha": "4e279ce2a954dcb7317c2696a42d6d62486f63ba",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/4e279ce2a954dcb7317c2696a42d6d62486f63ba",
+        "date_utc": "02 Jan 2027, 07:44 UTC",
+        "day": "2027-01-02",
         "title": "Record Telegram publishing state"
       },
       {
-        "sha": "35db008df83d0b6a579a678db80e93ee41ada2cd",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/35db008df83d0b6a579a678db80e93ee41ada2cd",
-        "date_utc": "01 Jan 2027, 17:06 UTC",
-        "day": "2027-01-01",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "9d463a65cafa6a522e3f384b38ebd08f92a1f6e1",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/9d463a65cafa6a522e3f384b38ebd08f92a1f6e1",
-        "date_utc": "01 Jan 2027, 17:06 UTC",
-        "day": "2027-01-01",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "ea1c72b1154aa19fda37f3a376260066464d6c15",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/ea1c72b1154aa19fda37f3a376260066464d6c15",
-        "date_utc": "01 Jan 2027, 17:06 UTC",
-        "day": "2027-01-01",
-        "title": "Record Telegram publishing state"
-      },
-      {
-        "sha": "da8a7765128a16644d48acf9fcd2cdf22a742556",
-        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/da8a7765128a16644d48acf9fcd2cdf22a742556",
-        "date_utc": "01 Jan 2027, 17:06 UTC",
-        "day": "2027-01-01",
+        "sha": "eec42283ddb551a70a34503f8db1c00b6aea655d",
+        "url": "https://github.com/aicon-hub/aicon-hub.github.io/commit/eec42283ddb551a70a34503f8db1c00b6aea655d",
+        "date_utc": "02 Jan 2027, 07:44 UTC",
+        "day": "2027-01-02",
         "title": "Record Telegram publishing state"
       }
     ],
-    "commit_total": 1366,
+    "commit_total": 1451,
     "calendar": [
-      {
-        "date": "2026-10-03",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-10-04",
         "level": 0,
@@ -571,6 +566,11 @@
         "date": "2027-01-01",
         "level": 1,
         "count": 11
+      },
+      {
+        "date": "2027-01-02",
+        "level": 0,
+        "count": 0
       }
     ],
     "history_url": "https://github.com/aicon-hub/aicon-hub.github.io/commits/main/",

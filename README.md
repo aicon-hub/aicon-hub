@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="cards/guides-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="cards/guides-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="cards/guides-dark.svg">
-  <img src="cards/guides-light.svg" alt="Read the guides. 798 public archive links." width="100%">
+  <img src="cards/guides-light.svg" alt="Read the guides. 804 public archive links." width="100%">
 </picture>
 </a>
 
@@ -78,8 +78,8 @@
 
 <h3 align="center">Fresh from the guide library</h3>
 
-<p align="center"><a href="https://aicon-hub.github.io/posts/truecaller-unlist-number-what-you-lose-24-hour-guide.html">Unlist your number</a><br>
-<a href="https://aicon-hub.github.io/posts/posts/kerala-ration-shops-closed-1-2-3-january-december-quota-4-5-january-january-distribution-6-january-guide.html">Ration shops shut 1, 2, 3 January: what to do</a><br>
-<a href="https://aicon-hub.github.io/posts/android-developer-verification-2027-apk-install-sideload-guide.html">Android developer verification: what changes when you install an app in 2027</a></p>
+<p align="center"><a href="https://aicon-hub.github.io/posts/iphone-personal-hotspot-cellular-only-carrier-wifi-bluetooth-guide.html">iPhone hotspot</a><br>
+<a href="https://aicon-hub.github.io/posts/gemini-gems-skills-transition-dates-files-guide.html">Gems became skills</a><br>
+<a href="https://aicon-hub.github.io/posts/iphone-battery-health-charge-limit-80-percent-optimised-charging-guide.html">iPhone battery health</a></p>
 
 <p align="center"><a href="https://aicon-hub.github.io/posts/about-aicon.html">About AiCoN</a> · <a href="mailto:aicon4tech@proton.me">Corrections and contact</a></p>
